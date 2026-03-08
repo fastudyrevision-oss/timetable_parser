@@ -1,0 +1,3161 @@
+[
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:30 AMEthics-II #URCG-5132To be allocated IAH CR-175 (Chemistry Hall) Monday 10:00 AM - 11:00 AM Object Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab) Monday 11:00 AM - 12:00 PM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-166 Tuesday 8:00 AM - 9:30 AMUnderstanding of Holy Quran-II #URCG-5130 Muhammad Umar Nissar Malik Pharmacy Hall Tuesday 10:00 AM - 11:00 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Information Technology MAB CR-171 Tuesday 11:00 AM - 12:00 PM Mathematics-II #URCM-5108Amna Bibi Department of Information Technology MAB CR-171 Wednesday 8:00 AM - 9:20 AMPakistan Studies #URCG-5128Khalil Shah Pharmacy Hall Wednesday 10:20 AM - 11:20 AM Database Systems #CMPC-5203 (Practical)Tooba Fayyaz Department of Information Technology MAB L-01 Wednesday 11:20 AM - 12:20 PM Software Engineering #CMPC-5101Anam Naz Department of Information Technology MAB CR-167 Wednesday 12:20 PM - 1:20 PM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-171 Thursday 8:00 AM - 9:00 AMDatabase Systems #CMPC-5203 (Practical)Tooba Fayyaz Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 9:00 AM - 10:00 AM Software Engineering #CMPC-5101Anam Naz Department of Information Technology MAB CR-171 Thursday 10:00 AM - 11:00 AM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-170 Thursday 11:00 AM - 12:00 PM Applied Physics #URCW-5201Muhammad Ashfaq Department of Statistics AKM CR-84 Thursday 12:00 PM - 1:00 PM Mathematics-II #URCM-5108Amna Bibi Department of Information Technology MAB CR-169 Friday 8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology MAB CR-167 Friday 9:00 AM - 10:00 AM Applied Physics #URCW-5201Muhammad Ashfaq Department of Statistics AKM CR-82 Friday 10:00 AM - 11:00 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Information Technology MAB L-01 Friday 12:00 PM - 1:00 PM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-166",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00",
+                "course_code": "URCG-5132To",
+                "details": "be allocated IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Object Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00 of Holy Quran-II",
+                "course_code": "URCG-5130",
+                "details": "Muhammad Umar Nissar Malik Pharmacy Hall"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Mathematics-II",
+                "course_code": "URCM-5108Amna",
+                "details": "Bibi Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5128Khalil",
+                "details": "Shah Pharmacy Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Tooba Fayyaz Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:20 AM - 12:20 PM",
+                "subject": "11:20 Software Engineering",
+                "course_code": "CMPC-5101Anam",
+                "details": "Naz Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Tooba Fayyaz Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Software Engineering",
+                "course_code": "CMPC-5101Anam",
+                "details": "Naz Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Applied Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Mathematics-II",
+                "course_code": "URCM-5108Amna",
+                "details": "Bibi Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applied Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Statistics AKM CR-82"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-166"
+            }
+        ]
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB L-01 Monday 9:00 AM - 10:00 AM Programming Fundamentals #CMPC-5201Taj Mahmood Department of Information Technology MAB CR-170 Monday 10:00 AM - 11:20 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Sikandar Choudry Department of Information Technology MAB L-01 Tuesday 9:00 AM - 10:00 AM Mathematics I (For Medical Students) #URCM-5107 Sadaf Nawaz Department of Information Technology MAB CR-167 Tuesday 10:00 AM - 12:00 PM Understanding of Holy Quran - I #URCG-5129Abu Sufyan Department of Information Technology Maryam Hall CR-2 Tuesday 12:00 PM - 1:00 PM Principles of Marketing #BUSB-5107 Dr. Muhammad Mubushar Department of Statistics AKM CR-84 Wednesday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Yasir Zaman Department of Information Technology MAB CR-169 Wednesday 10:00 AM - 11:00 AM Programming Fundamentals #CMPC-5201Taj Mahmood Department of Information Technology MAB CR-170 Wednesday 11:00 AM - 12:20 PM Applications of Information and Communication Technologies #URCG-5123 Sikandar Choudry Department of Information Technology MAB CR-171 Thursday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB L-01 Thursday 9:00 AM - 10:00 AM Applied Physics #URCW-5201Yasir Zaman Department of Information Technology Maryam Hall CR-9 Thursday 10:00 AM - 11:00 AM Mathematics I (For Medical Students) #URCM-5107 Sadaf Nawaz Department of Information Technology MAB CR-167 Thursday 11:00 AM - 12:00 PM Principles of Marketing #BUSB-5107 Dr. Muhammad Mubushar Department of Information Technology MAB CR-171 Friday 8:00 AM - 9:20 AMIslamic Studies #URCG-5105Sadia Rafiq IAH CR-175 (Chemistry Hall) Friday 9:20 AM - 10:50 AM Functional English #URCG-5118Faizan Ahmad IAH CR-175 (Chemistry Hall)",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:20 AM",
+                "subject": "10:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Sikandar Choudry Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Sadaf Nawaz Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 12:00 PM",
+                "subject": "10:00 Understanding of Holy Quran - I",
+                "course_code": "URCG-5129Abu",
+                "details": "Sufyan Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Principles of Marketing",
+                "course_code": "BUSB-5107",
+                "details": "Dr. Muhammad Mubushar Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Yasir",
+                "details": "Zaman Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 12:20 PM",
+                "subject": "11:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "Sikandar Choudry Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applied Physics",
+                "course_code": "URCW-5201Yasir",
+                "details": "Zaman Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Sadaf Nawaz Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Principles of Marketing",
+                "course_code": "BUSB-5107",
+                "details": "Dr. Muhammad Mubushar Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5105Sadia",
+                "details": "Rafiq IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Friday",
+                "time": "9:20 AM - 10:50 AM",
+                "subject": "9:20 Functional English",
+                "course_code": "URCG-5118Faizan",
+                "details": "Ahmad IAH CR-175 (Chemistry Hall)"
+            }
+        ]
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology MAB CR-171 Monday 9:00 AM - 10:00 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Information Technology MAB L-01 Monday 10:50 AM - 12:20 PM Understanding of Holy Quran-II #URCG-5130Muhammad Ramzan Physics Hall Monday 12:20 PM - 1:20 PM Mathematics-II #URCM-5108Adeeba Rafi Department of Mathematics AKM CR-79 Monday 1:20 PM - 2:20 PMDatabase Systems #CMPC-5203Iqra khan Department of Information Technology Maryam Hall CR-5 Tuesday 9:00 AM - 10:00 AM Object Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology Maryam Hall CR-8 Tuesday 12:00 PM - 1:00 PM Database Systems #CMPC-5203 (Practical)Amna Tahir Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Ashfaq Department of Information Technology Maryam Hall CR-8 Tuesday 1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Ashfaq Department of Information Technology Maryam Hall CR-8 Wednesday 8:00 AM - 9:20 AMPakistan Studies #URCG-5128Ifra Badar IAH CR-175 (Chemistry Hall) Wednesday 9:20 AM - 10:20 AM Software Engineering #CMPC-5101Anam Naz Department of Statistics AKM CR-85 Wednesday 11:00 AM - 12:00 PM Database Systems #CMPC-5203Iqra khan Department of Information Technology Maryam Hall CR-5 Wednesday 1:20 PM - 2:20 PMDatabase Systems #CMPC-5203 (Practical)Amna Tahir Department of Information Technology MAB L-01 Thursday 8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Anam Naz Department of Statistics AKM CR-83 Thursday 10:00 AM - 11:00 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 11:00 AM - 12:30 PM Ethics-II #URCG-5132To be allocated IAH CR-175 (Chemistry Hall) Thursday 1:30 PM - 2:30 PMDigital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology Maryam Hall CR-5 Friday 9:00 AM - 10:00 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-170 Friday 10:00 AM - 11:00 AM Mathematics-II #URCM-5108Adeeba Rafi Department of Information Technology MAB CR-170",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Monday",
+                "time": "10:50 AM - 12:20 PM",
+                "subject": "10:50 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130Muhammad",
+                "details": "Ramzan Physics Hall"
+            },
+            {
+                "day": "Monday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Mathematics-II",
+                "course_code": "URCM-5108Adeeba",
+                "details": "Rafi Department of Mathematics AKM CR-79"
+            },
+            {
+                "day": "Monday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Object Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Amna Tahir Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5128Ifra",
+                "details": "Badar IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:20 AM - 10:20 AM",
+                "subject": "9:20 Software Engineering",
+                "course_code": "CMPC-5101Anam",
+                "details": "Naz Department of Statistics AKM CR-85"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Amna Tahir Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Engineering",
+                "course_code": "CMPC-5101Anam",
+                "details": "Naz Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:30 PM",
+                "subject": "11:00 Ethics-II",
+                "course_code": "URCG-5132To",
+                "details": "be allocated IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:30 PM - 2:30 PM",
+                "subject": "1:30 Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics-II",
+                "course_code": "URCM-5108Adeeba",
+                "details": "Rafi Department of Information Technology MAB CR-170"
+            }
+        ]
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Yasir Zaman Department of Political Science Maryam Hall CR-3 Monday 11:00 AM - 12:00 PM Programming Fundamentals #CMPC-5201Umer farooq Department of Information Technology Maryam Hall CR-8 Tuesday 9:00 AM - 10:00 AM Functional English #URCG-5118Aqsa Saleem Department of Information Technology Maryam Hall CR-9 Tuesday 10:00 AM - 10:40 AM Understanding of Holy Quran - I #URCG-5129 Hussain Akram mohayyodin Department of Statistics AKM CR-83 Tuesday 10:40 AM - 11:20 AM Islamic Studies #URCG-5105Ahmad Bilal Department of Information Technology MAB CR-170 Tuesday 11:20 AM - 12:00 PM Islamic Studies #URCG-5105Ahmad Bilal Department of Information Technology MAB CR-170 Wednesday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB L-01 Wednesday 9:00 AM - 10:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) MOAZZAMA KHAN Department of Information Technology MAB L-01 Wednesday 11:00 AM - 12:00 PM Programming Fundamentals #CMPC-5201Umer farooq Department of Information Technology MAB CR-170 Wednesday 12:00 PM - 1:20 PM Applications of Information and Communication Technologies #URCG-5123 MOAZZAMA KHANDepartment of Physics IAH CR-185 Wednesday 1:40 PM - 2:40 PMFunctional English #URCG-5118Aqsa Saleem Department of Information Technology Maryam Hall CR-5 Thursday 9:00 AM - 10:00 AM Principles of Marketing #BUSB-5107Ayesha Bhakhtawar Department of Political Science Maryam Hall CR-3 Thursday 10:00 AM - 11:00 AM Mathematics I (For Medical Students) #URCM-5107 Ehsan Zakaullah Department of Political Science Maryam Hall CR-4 Thursday 12:00 PM - 1:00 PM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB Cyber L-05 (FYP Lab) Friday 10:20 AM - 11:20 AM Applied Physics #URCW-5201Yasir Zaman Department of Information Technology MAB CR-169 Friday 11:20 AM - 12:20 PM Applications of Information and Communication Technologies #URCG-5123 (Practical) MOAZZAMA KHAN Department of Information Technology MAB L-01 Friday 12:20 PM - 1:20 PM Mathematics I (For Medical Students) #URCM-5107 Ehsan Zakaullah Department of Political Science Maryam Hall CR-3 Friday 2:20 PM - 3:20 PMPrinciples of Marketing #BUSB-5107Ayesha Bhakhtawar Department of Information Technology MAB CR-166",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Yasir",
+                "details": "Zaman Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Functional English",
+                "course_code": "URCG-5118Aqsa",
+                "details": "Saleem Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Understanding of Holy Quran - I",
+                "course_code": "URCG-5129",
+                "details": "Hussain Akram mohayyodin Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:40 AM - 11:20 AM",
+                "subject": "10:40 Islamic Studies",
+                "course_code": "URCG-5105Ahmad",
+                "details": "Bilal Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:20 AM - 12:00 PM",
+                "subject": "11:20 Islamic Studies",
+                "course_code": "URCG-5105Ahmad",
+                "details": "Bilal Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) MOAZZAMA KHAN Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "MOAZZAMA KHANDepartment of Physics IAH CR-185"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:40 PM - 2:40 PM",
+                "subject": "1:40 English",
+                "course_code": "URCG-5118Aqsa",
+                "details": "Saleem Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Principles of Marketing",
+                "course_code": "BUSB-5107Ayesha",
+                "details": "Bhakhtawar Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Ehsan Zakaullah Department of Political Science Maryam Hall CR-4"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Friday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 Applied Physics",
+                "course_code": "URCW-5201Yasir",
+                "details": "Zaman Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Friday",
+                "time": "11:20 AM - 12:20 PM",
+                "subject": "11:20 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) MOAZZAMA KHAN Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Ehsan Zakaullah Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Friday",
+                "time": "2:20 PM - 3:20 PM",
+                "subject": "2:20 of Marketing",
+                "course_code": "BUSB-5107Ayesha",
+                "details": "Bhakhtawar Department of Information Technology MAB CR-166"
+            }
+        ]
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Aisha Tehreem Department of Information Technology Maryam Hall CR-8 Monday 9:00 AM - 10:00 AM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-171 Monday 10:00 AM - 11:00 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology Maryam Hall CR-8 Monday 11:00 AM - 12:00 PM Mathematics-II #URCM-5108To be allocated Department of Information Technology MAB CR-171 Tuesday 8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology MAB L-01 Tuesday 9:00 AM - 10:00 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Statistics AKM CR-84 Tuesday 10:00 AM - 11:00 AM Database Systems #CMPC-5203Iqra khan Department of Information Technology Maryam Hall CR-8 Tuesday 12:00 PM - 1:00 PM Applied Physics #URCW-5201Muhammad Ashfaq Department of Information Technology Maryam Hall CR-9 Tuesday 1:00 PM - 2:00 PMDatabase Systems #CMPC-5203 (Practical)Asma Sher Department of Information Technology MAB L-01 Wednesday 8:00 AM - 9:20 AMPakistan Studies #URCG-5128Ifra Badar IAH CR-175 (Chemistry Hall) Wednesday 9:20 AM - 10:20 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab) Wednesday 10:20 AM - 11:50 AM Understanding of Holy Quran-II #URCG-5130Naeem Ullah Farooq IAH CR-175 (Chemistry Hall) Thursday 8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Aisha Tehreem Department of Information Technology MAB CR-168 Thursday 9:00 AM - 10:00 AM Object Oriented Programming #CMPC-5202 (Practical) Anam Sahar Department of Statistics AKM CR-84 Thursday 10:00 AM - 11:00 AM Applied Physics #URCW-5201Muhammad Ashfaq Department of Information Technology Maryam Hall CR-5 Thursday 11:00 AM - 12:30 PM Ethics-II #URCG-5132To be allocated IAH CR-175 (Chemistry Hall) Friday 9:00 AM - 10:00 AM Database Systems #CMPC-5203 (Practical)Asma Sher Department of Information Technology MAB CR-171 Friday 11:00 AM - 12:00 PM Object Oriented Programming #CMPC-5202Anam Sahar Department of Information Technology MAB CR-171",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Engineering",
+                "course_code": "CMPC-5101Aisha",
+                "details": "Tehreem Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Mathematics-II",
+                "course_code": "URCM-5108To",
+                "details": "be allocated Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Applied Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Asma Sher Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5128Ifra",
+                "details": "Badar IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:20 AM - 10:20 AM",
+                "subject": "9:20 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:20 AM - 11:50 AM",
+                "subject": "10:20 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130Naeem",
+                "details": "Ullah Farooq IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Engineering",
+                "course_code": "CMPC-5101Aisha",
+                "details": "Tehreem Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Anam Sahar Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applied Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Ashfaq Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:30 PM",
+                "subject": "11:00 Ethics-II",
+                "course_code": "URCG-5132To",
+                "details": "be allocated IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Asma Sher Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Object Oriented Programming",
+                "course_code": "CMPC-5202Anam",
+                "details": "Sahar Department of Information Technology MAB CR-171"
+            }
+        ]
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 9:00 AM - 10:20 AM Islamic Studies #URCG-5105Sana Tabusam Institute of Arts and Design JBN CR-203 Monday 12:00 PM - 1:00 PM Programming Fundamentals #CMPC-5201Umer farooq Department of Information Technology MAB CR-170 Monday 1:00 PM - 2:00 PMApplied Physics #URCW-5201Sultan Mahmood Zangi Department of Information Technology MAB CR-166 Tuesday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 9:00 AM - 10:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 10:00 AM - 11:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB L-01 Tuesday 11:00 AM - 12:00 PM Applied Physics #URCW-5201Sultan Mahmood Zangi Department of Physics IAH CR-186 Tuesday 12:00 PM - 1:20 PM Applications of Information and Communication Technologies #URCG-5123 Usma Bibi Institute of Arts and Design JBN CR-201 Wednesday 8:00 AM - 9:00 AMPrinciples of Marketing #BUSB-5107Saira Raheem Department of Mathematics AKM CR-77 Wednesday 12:00 PM - 1:00 PM Programming Fundamentals #CMPC-5201Umer farooq Department of Information Technology MAB CR-170 Wednesday 1:20 PM - 2:20 PM Mathematics I (For Medical Students) #URCM-5107 Mr. Mudassar Iqbal Department of Information Technology Maryam Hall CR-9 Wednesday 1:20 PM - 2:20 PM Mathematics I (For Medical Students) #URCM-5107 Mr. Mudassar Iqbal Department of Information Technology Maryam Hall CR-9 Thursday 9:00 AM - 10:00 AM Principles of Marketing #BUSB-5107Saira Raheem Department of Information Technology MAB CR-168 Thursday 11:00 AM - 12:00 PM Functional English #URCG-5118Aleena Rehman Department of History and Pakistan Studies ALB CR-62 Thursday 12:00 PM - 12:40 PM Understanding of Holy Quran - I #URCG-5129Naeem Ullah Farooq Institute of Arts and Design JBN CR-203 Friday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Saleha Nisar Department of Information Technology MAB L-01 Friday 1:40 PM - 2:40 PMFunctional English #URCG-5118Aleena Rehman Institute of Chemistry IAH CR-178",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:20 AM",
+                "subject": "9:00 Islamic Studies",
+                "course_code": "URCG-5105Sana",
+                "details": "Tabusam Institute of Arts and Design JBN CR-203"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Physics",
+                "course_code": "URCW-5201Sultan",
+                "details": "Mahmood Zangi Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Applied Physics",
+                "course_code": "URCW-5201Sultan",
+                "details": "Mahmood Zangi Department of Physics IAH CR-186"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "Usma Bibi Institute of Arts and Design JBN CR-201"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 of Marketing",
+                "course_code": "BUSB-5107Saira",
+                "details": "Raheem Department of Mathematics AKM CR-77"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Mr. Mudassar Iqbal Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Mr. Mudassar Iqbal Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Principles of Marketing",
+                "course_code": "BUSB-5107Saira",
+                "details": "Raheem Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Functional English",
+                "course_code": "URCG-5118Aleena",
+                "details": "Rehman Department of History and Pakistan Studies ALB CR-62"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 12:40 PM",
+                "subject": "12:00 Understanding of Holy Quran - I",
+                "course_code": "URCG-5129Naeem",
+                "details": "Ullah Farooq Institute of Arts and Design JBN CR-203"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Saleha Nisar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "1:40 PM - 2:40 PM",
+                "subject": "1:40 English",
+                "course_code": "URCG-5118Aleena",
+                "details": "Rehman Institute of Chemistry IAH CR-178"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 ) Semester... Day Time Subject (Course Code)Teacher Room Monday 9:30 AM - 10:50 AM Civics and Community Engagement #URCG-5125 Bilal Tanveer Pharmacy Hall Monday 1:00 PM - 2:20 PMFinal Year Project II #CMPC-6703Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Tuesday 10:50 AM - 11:30 AM Translation of Holy Quran-IV #URCG-5111Faisal imran Physics Hall",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "9:30 AM - 10:50 AM",
+                "subject": "9:30 Civics and Community Engagement",
+                "course_code": "URCG-5125",
+                "details": "Bilal Tanveer Pharmacy Hall"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:20 PM",
+                "subject": "1:00 Year Project II",
+                "course_code": "CMPC-6703Dr.",
+                "details": "Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:50 AM - 11:30 AM",
+                "subject": "10:50 Translation of Holy Quran-IV",
+                "course_code": "URCG-5111Faisal",
+                "details": "imran Physics Hall"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 ) ... Day Time Subject (Course Code)Teacher Room Wednesday 8:00 AM - 8:40 AMProfessional Practices #URCS-6101Aisha Tehreem Department of Information Technology MAB CR-167 Wednesday 9:00 AM - 9:40 AMProfessional Practices #URCS-6101Aisha Tehreem Department of Information Technology Maryam Hall CR-2 Thursday 12:10 PM - 1:30 PM Ideology and Constitution of Pakistan #URCG-5122 Ahsan Abdullah Malik Physics Hall",
+        "classes": [
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 8:40 AM",
+                "subject": "8:00 Practices",
+                "course_code": "URCS-6101Aisha",
+                "details": "Tehreem Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 9:40 AM",
+                "subject": "9:00 Practices",
+                "course_code": "URCS-6101Aisha",
+                "details": "Tehreem Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:10 PM - 1:30 PM",
+                "subject": "12:10 Ideology and Constitution of Pakistan",
+                "course_code": "URCG-5122",
+                "details": "Ahsan Abdullah Malik Physics Hall"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 ) Semester... Day Time Subject (Course Code)Teacher Room Monday 10:00 AM - 11:00 AM Information Technology Infrastructure #ITDC-6203 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Monday 11:00 AM - 12:00 PM Mobile Application Development I #CSDE-6202 Hamza Zaheer Department of Information Technology MAB CR-167 Monday 1:00 PM - 2:00 PMWeb Engineering #CSDE-6205Amna Safder Department of Information Technology MAB CR-171 Tuesday 8:00 AM - 9:20 AM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Information Technology Maryam Hall CR-5 Tuesday 9:30 AM - 10:50 AM Entrepreneurship #URCG-5124Atia Bajwa Physics Hall Tuesday 11:00 AM - 12:00 PM Mobile Application Development I #CSDE-6202 Hamza Zaheer Department of Information Technology MAB CR-167 Tuesday 1:40 PM - 3:00 PMFinal Year Project I #CMPC-6702Azhar Mushtaq Institute of Chemistry IAH CR-178 Friday 8:00 AM - 9:20 AM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Statistics AKM CR-85 Friday 8:00 AM - 9:00 AMTechnical & Business Writing #ENGL-6101Naima Tassadiq Department of Sociology and Criminology JHB CR-197 Friday 10:00 AM - 10:40 AM Civics and Community Engagement #URCG-5125 Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-2 Friday 10:50 AM - 12:20 PM Understanding of Holy Quran-II #URCG-5130 Muhammad Waqas Khawar Physics Hall Friday 12:20 PM - 1:40 PM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Information Technology MAB CR-170",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Information Technology Infrastructure",
+                "course_code": "ITDC-6203",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Mobile Application Development I",
+                "course_code": "CSDE-6202",
+                "details": "Hamza Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Engineering",
+                "course_code": "CSDE-6205Amna",
+                "details": "Safder Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:30 AM - 10:50 AM",
+                "subject": "9:30 Entrepreneurship",
+                "course_code": "URCG-5124Atia",
+                "details": "Bajwa Physics Hall"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Mobile Application Development I",
+                "course_code": "CSDE-6202",
+                "details": "Hamza Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:40 PM - 3:00 PM",
+                "subject": "1:40 Year Project I",
+                "course_code": "CMPC-6702Azhar",
+                "details": "Mushtaq Institute of Chemistry IAH CR-178"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Statistics AKM CR-85"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 & Business Writing",
+                "course_code": "ENGL-6101Naima",
+                "details": "Tassadiq Department of Sociology and Criminology JHB CR-197"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Civics and Community Engagement",
+                "course_code": "URCG-5125",
+                "details": "Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Friday",
+                "time": "10:50 AM - 12:20 PM",
+                "subject": "10:50 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130",
+                "details": "Muhammad Waqas Khawar Physics Hall"
+            },
+            {
+                "day": "Friday",
+                "time": "12:20 PM - 1:40 PM",
+                "subject": "12:20 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Information Technology MAB CR-170"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 ) ... Day Time Subject (Course Code)Teacher Room Wednesday 8:00 AM - 9:00 AMTechnical & Business Writing #ENGL-6101Naima Tassadiq Department of Mathematics ABN CR-70 Wednesday 9:00 AM - 10:00 AM Network Security #ITDE-6216Azhar Mushtaq Department of Information Technology MAB CR-168 Wednesday 10:00 AM - 11:20 AM Civics and Community Engagement #URCG-5125 Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-2 Wednesday 12:40 PM - 1:20 PM Civics and Community Engagement #URCG-5125 Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-9 Wednesday 1:20 PM - 2:40 PMProfessional Practices #URCS-6101Aisha Tehreem Department of Information Technology MAB CR-167 Thursday 8:00 AM - 9:00 AMWeb Engineering #CSDE-6205Amna Safder Department of Computer Science Smart Lab Thursday 9:00 AM - 10:00 AM Information Technology Infrastructure #ITDC-6203 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Thursday 10:00 AM - 11:00 AM Network Security #ITDE-6216Azhar Mushtaq Department of Information Technology MAB CR-168 Thursday 1:00 PM - 2:20 PM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Information Technology Maryam Hall CR-9",
+        "classes": [
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 & Business Writing",
+                "course_code": "ENGL-6101Naima",
+                "details": "Tassadiq Department of Mathematics ABN CR-70"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Network Security",
+                "course_code": "ITDE-6216Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:20 AM",
+                "subject": "10:00 Civics and Community Engagement",
+                "course_code": "URCG-5125",
+                "details": "Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:40 PM - 1:20 PM",
+                "subject": "12:40 Civics and Community Engagement",
+                "course_code": "URCG-5125",
+                "details": "Yasir Iqbal Qureshi Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:40 PM",
+                "subject": "1:20 Practices",
+                "course_code": "URCS-6101Aisha",
+                "details": "Tehreem Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Engineering",
+                "course_code": "CSDE-6205Amna",
+                "details": "Safder Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Information Technology Infrastructure",
+                "course_code": "ITDC-6203",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Network Security",
+                "course_code": "ITDE-6216Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:20 PM",
+                "subject": "1:00 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Information Technology Maryam Hall CR-9"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 ) Semester... Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:20 AM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Information Technology Maryam Hall CR-5 Monday 10:20 AM - 11:40 AM Database Administration and Management #ITDC-6201 Amina Nawaz Department of Information Technology Maryam Hall CR-5 Monday 12:00 PM - 1:00 PM Mobile Application Development I #CSDE-6202 Hamza Zaheer Department of Information Technology MAB CR-167 Tuesday 8:00 AM - 9:00 AM Mobile Application Development I #CSDE-6202 Hamza Zaheer Department of Information Technology MAB CR-167 Tuesday 9:20 AM - 10:40 AM Foreign Language (Arabic/French etc.) #URCA-5102 Amjad Hussain Department of Information Technology Maryam Hall CR-5 Friday 10:00 AM - 11:20 AM System and Network Administration #ITDC-6202 Misbah Jabeen Department of Mathematics ABN CR-70 Friday 11:20 AM - 12:20 PM UI/UX Designing #ITDE-6218Usma Bibi Department of Information Technology MAB CR-170",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Monday",
+                "time": "10:20 AM - 11:40 AM",
+                "subject": "10:20 Database Administration and Management",
+                "course_code": "ITDC-6201",
+                "details": "Amina Nawaz Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Mobile Application Development I",
+                "course_code": "CSDE-6202",
+                "details": "Hamza Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Mobile Application Development I",
+                "course_code": "CSDE-6202",
+                "details": "Hamza Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:20 AM - 10:40 AM",
+                "subject": "9:20 Foreign Language (Arabic/French etc.)",
+                "course_code": "URCA-5102",
+                "details": "Amjad Hussain Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:20 AM",
+                "subject": "10:00 System and Network Administration",
+                "course_code": "ITDC-6202",
+                "details": "Misbah Jabeen Department of Mathematics ABN CR-70"
+            },
+            {
+                "day": "Friday",
+                "time": "11:20 AM - 12:20 PM",
+                "subject": "11:20 UI/UX Designing",
+                "course_code": "ITDE-6218Usma",
+                "details": "Bibi Department of Information Technology MAB CR-170"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 ) ... Day Time Subject (Course Code)Teacher Room Wednesday 9:00 AM - 10:00 AM Operating Systems #CMPC-6201Abdul Rauf Department of Information Technology Maryam Hall CR-8 Wednesday 12:20 PM - 1:20 PM UI/UX Designing #ITDE-6218Usma Bibi Department of Political Science Maryam Hall CR-3 Thursday 9:00 AM - 10:00 AM Operating Systems #CMPC-6201Abdul Rauf Department of Information Technology Maryam Hall CR-5 Thursday 12:00 PM - 1:20 PM System and Network Administration #ITDC-6202 Misbah Jabeen Department of Information Technology MAB CR-171",
+        "classes": [
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Operating Systems",
+                "course_code": "CMPC-6201Abdul",
+                "details": "Rauf Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 UI/UX Designing",
+                "course_code": "ITDE-6218Usma",
+                "details": "Bibi Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Operating Systems",
+                "course_code": "CMPC-6201Abdul",
+                "details": "Rauf Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 System and Network Administration",
+                "course_code": "ITDC-6202",
+                "details": "Misbah Jabeen Department of Information Technology MAB CR-171"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2022-2026 ) Semester#8 Day Time Subject (Course Code)Teacher Room Monday 10:00 AM - 11:00 AM Cyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168 Tuesday 8:00 AM - 9:00 AM Database Administration and Management #ITCC-406 (Practical) Aoun Abbas Department of Information Technology MAB CR-171 Tuesday 9:00 AM - 10:00 AM Final Year Project-II #CMPC-402 Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170 Tuesday 10:50 AM - 11:30 AM Translation of Holy Quran-IV #URCG-5111Faisal imran Physics Hall Wednesday 9:00 AM - 10:00 AM Database Administration and Management #ITCC-406 Aoun Abbas Department of Information Technology MAB CR-167 Wednesday 11:40 AM - 12:40 PM Citizenship #URCC-1010Zubair Hanif Department of Information Technology MAB CR-169 Wednesday 12:40 PM - 1:40 PM Cyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168 Thursday 11:00 AM - 12:00 PM Final Year Project-II #CMPC-402 Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170 Thursday 12:00 PM - 1:00 PM Citizenship #URCC-1010Zubair Hanif Department of Information Technology Maryam Hall CR-5 Friday 9:00 AM - 10:00 AM Database Administration and Management #ITCC-406 Aoun Abbas Department of Information Technology MAB CR-167 Friday 11:00 AM - 12:00 PM Database Administration and Management #ITCC-406 (Practical) Aoun Abbas Department of Computer Science Smart Lab",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Cyber Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Aoun Abbas Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Final Year Project-II",
+                "course_code": "CMPC-402",
+                "details": "Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:50 AM - 11:30 AM",
+                "subject": "10:50 Translation of Holy Quran-IV",
+                "course_code": "URCG-5111Faisal",
+                "details": "imran Physics Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Aoun Abbas Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:40 AM - 12:40 PM",
+                "subject": "11:40 Citizenship",
+                "course_code": "URCC-1010Zubair",
+                "details": "Hanif Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:40 PM - 1:40 PM",
+                "subject": "12:40 Cyber Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Final Year Project-II",
+                "course_code": "CMPC-402",
+                "details": "Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Citizenship",
+                "course_code": "URCC-1010Zubair",
+                "details": "Hanif Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Aoun Abbas Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Aoun Abbas Department of Computer Science Smart Lab"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMTechnical and Business Writing #ENGL-302Asad Nazar Awan Institute of Arts and Design JBN CR-199 Monday 9:00 AM - 10:00 AM Human Resource Management #BUSB-302Atia Bajwa Department of Information Technology MAB CR-169 Tuesday 8:00 AM - 9:00 AM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Information Technology MAB CR-170 Tuesday 9:40 AM - 10:40 AM Routing and Switching #ITEC-414Zill e Haseeb Institute of Chemistry IAH CR-180 Tuesday 11:00 AM - 12:00 PM Linear Algebra #MATH-5105Shamakh Department of Information Technology Maryam Hall CR-8 Wednesday 8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid Department of Information Technology Maryam Hall CR-9 Wednesday 9:00 AM - 10:00 AM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Information Technology MAB CR-171 Wednesday 12:00 PM - 1:00 PM Routing and Switching #ITEC-414Zill e Haseeb Department of Information Technology Maryam Hall CR-8 Thursday 8:00 AM - 9:00 AMHuman Resource Management #BUSB-302Atia Bajwa Department of Information Technology MAB CR-170 Thursday 9:00 AM - 10:00 AM Linear Algebra #MATH-5105Shamakh Department of Information Technology MAB CR-166 Thursday 10:00 AM - 10:40 AM Translation of Holy Quran-III #URCG-5111Muhammad Abrar Department of Information Technology Maryam Hall CR-2 Friday 8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid Department of Information Technology MAB CR-170 Friday 11:00 AM - 12:00 PM Technical and Business Writing #ENGL-302Asad Nazar Awan Department of Statistics AKM CR-83",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 and Business Writing",
+                "course_code": "ENGL-302Asad",
+                "details": "Nazar Awan Institute of Arts and Design JBN CR-199"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Human Resource Management",
+                "course_code": "BUSB-302Atia",
+                "details": "Bajwa Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:40 AM - 10:40 AM",
+                "subject": "9:40 Routing and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Institute of Chemistry IAH CR-180"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Linear Algebra",
+                "course_code": "MATH-5105Shamakh",
+                "details": "Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Routing and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Resource Management",
+                "course_code": "BUSB-302Atia",
+                "details": "Bajwa Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Linear Algebra",
+                "course_code": "MATH-5105Shamakh",
+                "details": "Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Translation of Holy Quran-III",
+                "course_code": "URCG-5111Muhammad",
+                "details": "Abrar Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Technical and Business Writing",
+                "course_code": "ENGL-302Asad",
+                "details": "Nazar Awan Department of Statistics AKM CR-83"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4 Day Time Subject (Course Code)Teacher Room Monday 9:00 AM - 10:00 AM Cyber Security #ITDC-5202Ayesha Shahzad Department of Information Technology MAB CR-168 Monday 10:40 AM - 11:40 AM Linear Algebra #MATH-5102Dr. Muhammad Yaseen Department of History and Pakistan Studies ALB CR-62 Tuesday 8:00 AM - 9:00 AMWeb Technologies #ITDC-5201Amna Safder Department of Statistics AKM CR-84 Tuesday 9:00 AM - 10:00 AM Applied Physics #URCW-5201Assad Abbas Malik Department of Information Technology MAB CR-169 Tuesday 10:00 AM - 11:00 AM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Wednesday 8:00 AM - 8:40 AMTranslation of Holy Quran-II #URCG-5111Asif ur Rehman Physics Hall Wednesday 9:00 AM - 10:00 AM Multivariable Calculus #MATH-5101Mr. Mudassar Iqbal Department of Information Technology Maryam Hall CR-9 Wednesday 10:40 AM - 11:40 AM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Thursday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Assad Abbas Malik Department of Information Technology MAB CR-167 Thursday 10:40 AM - 11:40 AM Web Technologies #ITDC-5201Amna Safder Institute of Chemistry IAH CR-180 Thursday 12:00 PM - 1:00 PM Linear Algebra #MATH-5102Dr. Muhammad Yaseen Department of Information Technology Maryam Hall CR-8 Friday 8:00 AM - 9:00 AMMultivariable Calculus #MATH-5101Mr. Mudassar Iqbal Department of Information Technology MAB CR-169 Friday 9:20 AM - 10:20 AM Cyber Security #ITDC-5202Ayesha Shahzad Department of Information Technology Maryam Hall CR-9",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Cyber Security",
+                "course_code": "ITDC-5202Ayesha",
+                "details": "Shahzad Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Monday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Linear Algebra",
+                "course_code": "MATH-5102Dr.",
+                "details": "Muhammad Yaseen Department of History and Pakistan Studies ALB CR-62"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applied Physics",
+                "course_code": "URCW-5201Assad",
+                "details": "Abbas Malik Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 8:40 AM",
+                "subject": "8:00 of Holy Quran-II",
+                "course_code": "URCG-5111Asif",
+                "details": "ur Rehman Physics Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Multivariable Calculus",
+                "course_code": "MATH-5101Mr.",
+                "details": "Mudassar Iqbal Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Assad",
+                "details": "Abbas Malik Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Web Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Institute of Chemistry IAH CR-180"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Linear Algebra",
+                "course_code": "MATH-5102Dr.",
+                "details": "Muhammad Yaseen Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Calculus",
+                "course_code": "MATH-5101Mr.",
+                "details": "Mudassar Iqbal Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Friday",
+                "time": "9:20 AM - 10:20 AM",
+                "subject": "9:20 Cyber Security",
+                "course_code": "ITDC-5202Ayesha",
+                "details": "Shahzad Department of Information Technology Maryam Hall CR-9"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMMobile Application Development #ITEC-303Hamza Zaheer Department of Information Technology MAB CR-167 Monday 11:00 AM - 12:00 PM Cloud Computing #ITEC-302Dr. Humaira Ijaz Department of Information Technology MAB CR-170 Tuesday 8:00 AM - 9:00 AMDatabase Systems #CMPC-301 (Practical)Misbah Jabeen Department of Information Technology MAB CR-169 Tuesday 9:00 AM - 10:00 AM System and Network Administration #ITCC-301 (Practical) Misbah Jabeen Institute of Arts and Design JBN CR-201 Tuesday 10:00 AM - 11:00 AM Mobile Application Development #ITEC-303Hamza Zaheer Department of Information Technology MAB CR-167 Tuesday 12:10 PM - 1:10 PM Information Security #CMPC-303Azhar Mushtaq Department of Information Technology MAB CR-168 Tuesday 1:10 PM - 2:10 PMCloud Computing #ITEC-302Dr. Humaira Ijaz Department of Information Technology MAB CR-171 Wednesday 8:00 AM - 9:00 AM System and Network Administration #ITCC-301 Misbah Jabeen Department of Sociology and Criminology JHB CR-197 Wednesday 10:20 AM - 11:20 AM Database Systems #CMPC-301 (Practical)Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab) Wednesday 11:20 AM - 12:20 PM System and Network Administration #ITCC-301 (Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 9:00 AM - 10:00 AM Database Systems #CMPC-301Misbah Jabeen Department of Information Technology Maryam Hall CR-8 Thursday 12:00 PM - 1:00 PM Information Security #CMPC-303Azhar Mushtaq Department of Information Technology MAB CR-168 Friday 8:00 AM - 9:00 AMDatabase Systems #CMPC-301Misbah Jabeen Department of Information Technology MAB CR-166 Friday 9:00 AM - 10:00 AM System and Network Administration #ITCC-301 Misbah Jabeen Department of Information Technology Maryam Hall CR-2",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Application Development",
+                "course_code": "ITEC-303Hamza",
+                "details": "Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Cloud Computing",
+                "course_code": "ITEC-302Dr.",
+                "details": "Humaira Ijaz Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Systems",
+                "course_code": "CMPC-301",
+                "details": "(Practical)Misbah Jabeen Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 System and Network Administration",
+                "course_code": "ITCC-301",
+                "details": "(Practical) Misbah Jabeen Institute of Arts and Design JBN CR-201"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mobile Application Development",
+                "course_code": "ITEC-303Hamza",
+                "details": "Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:10 PM - 1:10 PM",
+                "subject": "12:10 Information Security",
+                "course_code": "CMPC-303Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:10 PM - 2:10 PM",
+                "subject": "1:10 Computing",
+                "course_code": "ITEC-302Dr.",
+                "details": "Humaira Ijaz Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 System and Network Administration",
+                "course_code": "ITCC-301",
+                "details": "Misbah Jabeen Department of Sociology and Criminology JHB CR-197"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 Database Systems",
+                "course_code": "CMPC-301",
+                "details": "(Practical)Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:20 AM - 12:20 PM",
+                "subject": "11:20 System and Network Administration",
+                "course_code": "ITCC-301",
+                "details": "(Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Systems",
+                "course_code": "CMPC-301Misbah",
+                "details": "Jabeen Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Information Security",
+                "course_code": "CMPC-303Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Systems",
+                "course_code": "CMPC-301Misbah",
+                "details": "Jabeen Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 System and Network Administration",
+                "course_code": "ITCC-301",
+                "details": "Misbah Jabeen Department of Information Technology Maryam Hall CR-2"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:30 AMEthics-II #URCG-5132To be allocated IAH CR-175 (Chemistry Hall) Monday 10:00 AM - 11:00 AM Software Engineering #CMPC-5101Aisha Tehreem Department of Information Technology MAB CR-170 Monday 12:00 PM - 1:00 PM Object Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-168 Monday 1:20 PM - 2:20 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 8:00 AM - 9:30 AMUnderstanding of Holy Quran-II #URCG-5130 Muhammad Umar Nissar Malik Pharmacy Hall Tuesday 10:00 AM - 11:00 AM Applied Physics #URCW-5201Naveed Ahmad Noor Institute of Arts and Design JBN CR-201 Tuesday 11:00 AM - 12:00 PM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-166 Wednesday 8:00 AM - 9:20 AMPakistan Studies #URCG-5128Khalil Shah Pharmacy Hall Wednesday 10:20 AM - 11:20 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-167 Wednesday 11:20 AM - 12:20 PM Database Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB L-01 Wednesday 12:20 PM - 1:20 PM Mathematics-II #URCM-5108Syda Faiqa Hassan Department of Physics IAH CR-187 Wednesday 1:20 PM - 2:20 PMDatabase Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-166 Thursday 8:00 AM - 9:00 AMDigital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-169 Thursday 9:00 AM - 10:00 AM Software Engineering #CMPC-5101Aisha Tehreem Department of Information Technology MAB CR-167 Thursday 10:00 AM - 11:00 AM Mathematics-II #URCM-5108Syda Faiqa Hassan Department of Statistics AKM CR-85 Thursday 11:00 AM - 12:00 PM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB L-01 Thursday 12:00 PM - 1:00 PM Applied Physics #URCW-5201Naveed Ahmad Noor Department of Mathematics ABN CR-68 Friday 9:00 AM - 10:00 AM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB L-01 Friday 1:20 PM - 2:20 PMObject Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-166",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00",
+                "course_code": "URCG-5132To",
+                "details": "be allocated IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Software Engineering",
+                "course_code": "CMPC-5101Aisha",
+                "details": "Tehreem Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Monday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00 of Holy Quran-II",
+                "course_code": "URCG-5130",
+                "details": "Muhammad Umar Nissar Malik Pharmacy Hall"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applied Physics",
+                "course_code": "URCW-5201Naveed",
+                "details": "Ahmad Noor Institute of Arts and Design JBN CR-201"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5128Khalil",
+                "details": "Shah Pharmacy Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:20 AM - 12:20 PM",
+                "subject": "11:20 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Mathematics-II",
+                "course_code": "URCM-5108Syda",
+                "details": "Faiqa Hassan Department of Physics IAH CR-187"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Software Engineering",
+                "course_code": "CMPC-5101Aisha",
+                "details": "Tehreem Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics-II",
+                "course_code": "URCM-5108Syda",
+                "details": "Faiqa Hassan Department of Statistics AKM CR-85"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Applied Physics",
+                "course_code": "URCW-5201Naveed",
+                "details": "Ahmad Noor Department of Mathematics ABN CR-68"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-166"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3 Day Time Subject (Course Code)Teacher Room Monday 9:00 AM - 9:40 AMComputer Networks #CMPC-5208Aoun Abbas Department of Information Technology MAB CR-166 Monday 9:40 AM - 10:40 AM Calculus and Analytic Geometry (For Medical Students) #URCQ-5102 Aiman Department of Statistics AKM CR-85 Monday 12:00 PM - 1:00 PM Data Structures #CMPC-5205Dr. Bushra Jamil Department of Information Technology MAB CR-171 Tuesday 8:00 AM - 9:20 AMInformation Security #CMPC-5206Ayesha Shahzad Department of Information Technology MAB CR-168 Tuesday 10:00 AM - 10:40 AM Computer Networks #CMPC-5208Aoun Abbas Department of Mathematics AKM CR-76 Tuesday 10:40 AM - 11:40 AM Software Engineering #CMPC-5101Saleha Nisar Department of Information Technology Maryam Hall CR-5 Tuesday 12:00 PM - 1:00 PM Data Structures #CMPC-5205 (Practical)Saleha Nisar Department of Information Technology MAB L-01 Tuesday 1:00 PM - 2:00 PMInformation Security #CMPC-5206 (Practical)Ayesha Shahzad Department of Information Technology MAB Cyber L-05 (FYP Lab) Wednesday 9:00 AM - 10:00 AM Artificial Intelligence #CMPC-5207Taj Mahmood Department of Information Technology MAB CR-166 Wednesday 10:00 AM - 11:00 AM Data Structures #CMPC-5205Dr. Bushra Jamil Department of Information Technology MAB CR-166 Thursday 8:00 AM - 9:30 AMExpository Writing #URCG-5119Sana Batool Physics Hall Thursday 10:00 AM - 11:00 AM Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01 Thursday 12:00 PM - 1:00 PM Information Security #CMPC-5206 (Practical)Ayesha Shahzad Department of Information Technology MAB L-01 Friday 8:00 AM - 9:00 AMArtificial Intelligence #CMPC-5207Taj Mahmood Department of Information Technology Maryam Hall CR-5 Friday 9:00 AM - 10:00 AM Software Engineering #CMPC-5101Saleha Nisar Department of Information Technology Maryam Hall CR-8 Friday 10:00 AM - 11:00 AM Data Structures #CMPC-5205 (Practical)Saleha Nisar Department of Information Technology MAB CR-168 Friday 11:00 AM - 12:00 PM Calculus and Analytic Geometry (For Medical Students) #URCQ-5102 Aiman Department of Statistics AKM CR-81 Friday 12:00 PM - 1:00 PM Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 9:40 AM",
+                "subject": "9:00 Networks",
+                "course_code": "CMPC-5208Aoun",
+                "details": "Abbas Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Monday",
+                "time": "9:40 AM - 10:40 AM",
+                "subject": "9:40 Calculus and Analytic Geometry (For Medical Students)",
+                "course_code": "URCQ-5102",
+                "details": "Aiman Department of Statistics AKM CR-85"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Data Structures",
+                "course_code": "CMPC-5205Dr.",
+                "details": "Bushra Jamil Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Security",
+                "course_code": "CMPC-5206Ayesha",
+                "details": "Shahzad Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Computer Networks",
+                "course_code": "CMPC-5208Aoun",
+                "details": "Abbas Department of Mathematics AKM CR-76"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Software Engineering",
+                "course_code": "CMPC-5101Saleha",
+                "details": "Nisar Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Data Structures",
+                "course_code": "CMPC-5205",
+                "details": "(Practical)Saleha Nisar Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Security",
+                "course_code": "CMPC-5206",
+                "details": "(Practical)Ayesha Shahzad Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Artificial Intelligence",
+                "course_code": "CMPC-5207Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Data Structures",
+                "course_code": "CMPC-5205Dr.",
+                "details": "Bushra Jamil Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00 Writing",
+                "course_code": "URCG-5119Sana",
+                "details": "Batool Physics Hall"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Computer Networks",
+                "course_code": "CMPC-5208",
+                "details": "(Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Information Security",
+                "course_code": "CMPC-5206",
+                "details": "(Practical)Ayesha Shahzad Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Intelligence",
+                "course_code": "CMPC-5207Taj",
+                "details": "Mahmood Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Software Engineering",
+                "course_code": "CMPC-5101Saleha",
+                "details": "Nisar Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Data Structures",
+                "course_code": "CMPC-5205",
+                "details": "(Practical)Saleha Nisar Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Calculus and Analytic Geometry (For Medical Students)",
+                "course_code": "URCQ-5102",
+                "details": "Aiman Department of Statistics AKM CR-81"
+            },
+            {
+                "day": "Friday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Computer Networks",
+                "course_code": "CMPC-5208",
+                "details": "(Practical)Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 9:00 AM - 10:20 AM Applications of Information and Communication Technologies #URCG-5123 Hamza Zaheer Department of Information Technology MAB CR-167 Monday 12:40 PM - 1:40 PM BUSB-6101 #I Dr. Muhammad Mubushar Department of Mathematics AKM CR-77 Monday 2:20 PM - 3:20 PM Programming Fundamentals #CMPC-5201 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 8:00 AM - 9:30 AMUnderstanding of Holy Quran-I #URCG-5129Asiya Batool Physics Hall Tuesday 11:00 AM - 12:00 PM Programming Fundamentals #CMPC-5201 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Wednesday 8:00 AM - 9:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab) Wednesday 9:00 AM - 10:00 AM Mathematics I (For Medical Students) #URCM-5107 Shamakh Department of Information Technology MAB CR-169 Thursday 8:00 AM - 9:00 AMProgramming Fundamentals #CMPC-5201Taj Mahmood Department of Information Technology MAB CR-166 Thursday 9:00 AM - 10:00 AM Programming Fundamentals #CMPC-5201Taj Mahmood Department of Information Technology MAB L-01 Thursday 10:00 AM - 11:00 AM Applied Physics #URCW-5201Fahim Ahmed Department of Statistics AKM CR-83 Thursday 10:00 AM - 11:00 AM Applied Physics #URCW-5201Fahim Ahmed Department of Statistics AKM CR-83 Thursday 11:00 AM - 12:00 PM Mathematics I (For Medical Students) #URCM-5107 Shamakh Department of Information Technology MAB CR-166 Thursday 12:00 PM - 1:00 PM BUSB-6101 #I Dr. Muhammad Mubushar Department of Mathematics AKM CR-77 Friday 8:00 AM - 9:20 AMIslamic Studies #URCG-5105Sadia Rafiq IAH CR-175 (Chemistry Hall) Friday 9:20 AM - 10:50 AM Functional English #URCG-5118Faizan Ahmad IAH CR-175 (Chemistry Hall) Friday 11:00 AM - 12:00 PM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:20 AM",
+                "subject": "9:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "Hamza Zaheer Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Monday",
+                "time": "12:40 PM - 1:40 PM",
+                "subject": "12:40 BUSB-6101 #I Dr. Muhammad Mubushar Department of Mathematics AKM CR-77",
+                "course_code": null,
+                "details": ""
+            },
+            {
+                "day": "Monday",
+                "time": "2:20 PM - 3:20 PM",
+                "subject": "2:20 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:30 AM",
+                "subject": "8:00 of Holy Quran-I",
+                "course_code": "URCG-5129Asiya",
+                "details": "Batool Physics Hall"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Shamakh Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Fundamentals",
+                "course_code": "CMPC-5201Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Taj",
+                "details": "Mahmood Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applied Physics",
+                "course_code": "URCW-5201Fahim",
+                "details": "Ahmed Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applied Physics",
+                "course_code": "URCW-5201Fahim",
+                "details": "Ahmed Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Shamakh Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 BUSB-6101 #I Dr. Muhammad Mubushar Department of Mathematics AKM CR-77",
+                "course_code": null,
+                "details": ""
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Studies",
+                "course_code": "URCG-5105Sadia",
+                "details": "Rafiq IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Friday",
+                "time": "9:20 AM - 10:50 AM",
+                "subject": "9:20 Functional English",
+                "course_code": "URCG-5118Faizan",
+                "details": "Ahmad IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8 Day Time Subject (Course Code)Teacher Room Monday 10:00 AM - 11:00 AM Citizenship #URCC-1010Yasir Iqbal Qureshi Department of Political Science Maryam Hall CR-3 Monday 11:00 AM - 12:00 PM Final Year Project-II #CMPC-402Dr. Bushra Jamil Department of Computer Science Smart Lab Monday 12:00 PM - 1:00 PM Database Administration and Management #ITCC-406 (Practical) Amina Nawaz Department of Information Technology Maryam Hall CR-5 Monday 1:00 PM - 2:00 PMCyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168 Wednesday 9:00 AM - 10:00 AM Database Administration and Management #ITCC-406 Zill e Haseeb Institute of Arts and Design JBN CR-209 Wednesday 10:00 AM - 10:40 AM Translation of Holy Quran-IV #URCG-5111Faisal imran Physics Hall Wednesday 10:40 AM - 11:40 AM Cyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168 Thursday 8:00 AM - 9:00 AM Database Administration and Management #ITCC-406 Zill e Haseeb Department of Information Technology Maryam Hall CR-2 Thursday 12:00 PM - 1:00 PM Database Administration and Management #ITCC-406 (Practical) Amina Nawaz Department of Computer Science Smart Lab Friday 8:00 AM - 9:00 AMFinal Year Project-II #CMPC-402Dr. Bushra Jamil Department of Sociology and Criminology JHB CR-VCR (sociology) Friday 9:00 AM - 10:00 AM Citizenship #URCC-1010Yasir Iqbal Qureshi Department of Political Science Maryam Hall CR-4",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Citizenship",
+                "course_code": "URCC-1010Yasir",
+                "details": "Iqbal Qureshi Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Final Year Project-II",
+                "course_code": "CMPC-402Dr.",
+                "details": "Bushra Jamil Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Amina Nawaz Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Zill e Haseeb Institute of Arts and Design JBN CR-209"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Translation of Holy Quran-IV",
+                "course_code": "URCG-5111Faisal",
+                "details": "imran Physics Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Cyber Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Zill e Haseeb Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Amina Nawaz Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Year Project-II",
+                "course_code": "CMPC-402Dr.",
+                "details": "Bushra Jamil Department of Sociology and Criminology JHB CR-VCR (sociology)"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Citizenship",
+                "course_code": "URCC-1010Yasir",
+                "details": "Iqbal Qureshi Department of Political Science Maryam Hall CR-4"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Statistics AKM CR-83 Tuesday 8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid Department of Mathematics AKM CR-79 Tuesday 9:00 AM - 10:00 AM Human Resource Management #BUSB-302Hasnain Abid Department of Statistics AKM CR-83 Tuesday 11:40 AM - 12:40 PM Technical and Business Writing #ENGL-302Shoaib Mehmood Department of Information Technology Maryam Hall CR-5 Wednesday 11:00 AM - 12:00 PM Routing and Switching #ITEC-414Zill e Haseeb Department of Information Technology Maryam Hall CR-8 Wednesday 12:00 PM - 12:40 PM Translation of Holy Quran-III #URCG-5111Naeem Ullah Farooq Department of Information Technology Maryam Hall CR-5 Wednesday 1:00 PM - 2:00 PMTechnical and Business Writing #ENGL-302Shoaib Mehmood Department of Information Technology Maryam Hall CR-8 Thursday 8:00 AM - 9:00 AMLinear Algebra #MATH-5105Adeeba Rafi Department of Mathematics AKM CR-77 Thursday 10:00 AM - 11:00 AM Routing and Switching #ITEC-414Zill e Haseeb Department of Information Technology Maryam Hall CR-9 Thursday 12:00 PM - 1:00 PM Human Resource Management #BUSB-302Hasnain Abid Department of Information Technology Maryam Hall CR-9 Friday 9:00 AM - 10:00 AM Artificial Intelligence #ITEC-416Rabia Zahid Department of Mathematics AKM CR-77 Friday 10:20 AM - 11:20 AM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Information Technology Maryam Hall CR-9 Friday 1:00 PM - 2:00 PMLinear Algebra #MATH-5105Adeeba Rafi Department of Information Technology MAB CR-168",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Mathematics AKM CR-79"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Human Resource Management",
+                "course_code": "BUSB-302Hasnain",
+                "details": "Abid Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:40 AM - 12:40 PM",
+                "subject": "11:40 Technical and Business Writing",
+                "course_code": "ENGL-302Shoaib",
+                "details": "Mehmood Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Routing and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 12:40 PM",
+                "subject": "12:00 Translation of Holy Quran-III",
+                "course_code": "URCG-5111Naeem",
+                "details": "Ullah Farooq Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 and Business Writing",
+                "course_code": "ENGL-302Shoaib",
+                "details": "Mehmood Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Algebra",
+                "course_code": "MATH-5105Adeeba",
+                "details": "Rafi Department of Mathematics AKM CR-77"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Routing and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Human Resource Management",
+                "course_code": "BUSB-302Hasnain",
+                "details": "Abid Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Artificial Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Mathematics AKM CR-77"
+            },
+            {
+                "day": "Friday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Friday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Algebra",
+                "course_code": "MATH-5105Adeeba",
+                "details": "Rafi Department of Information Technology MAB CR-168"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMLinear Algebra #MATH-5102 Dr. Muhammad Samraiz Department of Statistics AKM CR-81 Monday 10:00 AM - 11:00 AM Multivariable Calculus #MATH-5101Salma Naseer Department of Mathematics AKM CR-76 Monday 11:00 AM - 12:00 PM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Tuesday 9:20 AM - 10:20 AM Cyber Security #ITDC-5202Azhar Mushtaq Department of Information Technology MAB CR-168 Wednesday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Assad Abbas Malik Department of Information Technology MAB CR-168 Wednesday 11:40 AM - 12:40 PM Cyber Security #ITDC-5202Azhar Mushtaq Department of Information Technology MAB CR-168 Wednesday 12:40 PM - 1:40 PM Applied Physics #URCW-5201Assad Abbas Malik Department of Information Technology MAB CR-169 Thursday 11:00 AM - 12:00 PM Linear Algebra #MATH-5102 Dr. Muhammad Samraiz Department of Information Technology Maryam Hall CR-9 Thursday 12:00 PM - 1:00 PM Web Technologies #ITDC-5201Amna Safder Department of Information Technology Maryam Hall CR-2 Thursday 1:00 PM - 2:00 PM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Friday 9:30 AM - 10:10 AM Translation of Holy Quran-II #URCG-5111Sana Tabusam Physics Hall Friday 10:10 AM - 11:10 AM Web Technologies #ITDC-5201Amna Safder Department of Information Technology MAB CR-166 Friday 11:10 AM - 12:10 PM Multivariable Calculus #MATH-5101Salma Naseer Department of Mathematics AKM CR-76",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Algebra",
+                "course_code": "MATH-5102",
+                "details": "Dr. Muhammad Samraiz Department of Statistics AKM CR-81"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Multivariable Calculus",
+                "course_code": "MATH-5101Salma",
+                "details": "Naseer Department of Mathematics AKM CR-76"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:20 AM - 10:20 AM",
+                "subject": "9:20 Cyber Security",
+                "course_code": "ITDC-5202Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Assad",
+                "details": "Abbas Malik Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:40 AM - 12:40 PM",
+                "subject": "11:40 Cyber Security",
+                "course_code": "ITDC-5202Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:40 PM - 1:40 PM",
+                "subject": "12:40 Applied Physics",
+                "course_code": "URCW-5201Assad",
+                "details": "Abbas Malik Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Linear Algebra",
+                "course_code": "MATH-5102",
+                "details": "Dr. Muhammad Samraiz Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Web Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Friday",
+                "time": "9:30 AM - 10:10 AM",
+                "subject": "9:30 Translation of Holy Quran-II",
+                "course_code": "URCG-5111Sana",
+                "details": "Tabusam Physics Hall"
+            },
+            {
+                "day": "Friday",
+                "time": "10:10 AM - 11:10 AM",
+                "subject": "10:10 Web Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Friday",
+                "time": "11:10 AM - 12:10 PM",
+                "subject": "11:10 Multivariable Calculus",
+                "course_code": "MATH-5101Salma",
+                "details": "Naseer Department of Mathematics AKM CR-76"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 8:40 AMEthics-II #URCG-5132To be allocated Department of Mathematics ABN CR-68 Monday 9:30 AM - 10:50 AM Pakistan Studies #URCG-5128Ifra Badar IAH CR-175 (Chemistry Hall) Monday 12:00 PM - 1:00 PM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology Maryam Hall CR-8 Monday 1:00 PM - 2:00 PMObject Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Political Science Maryam Hall CR-3 Monday 2:20 PM - 3:20 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB L-01 Tuesday 8:00 AM - 9:00 AMMathematics-II #URCM-5108Syda Faiqa Hassan Department of Information Technology Maryam Hall CR-9 Tuesday 9:00 AM - 10:00 AM Applied Physics #URCW-5201Naveed Ahmad Noor Institute of Arts and Design JBN CR-199 Tuesday 11:00 AM - 12:00 PM Database Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB L-01 Tuesday 1:00 PM - 2:00 PMSoftware Engineering #CMPC-5101Amna Tahir Department of Information Technology Maryam Hall CR-9 Wednesday 8:00 AM - 9:00 AMMathematics-II #URCM-5108Syda Faiqa Hassan Department of Information Technology Maryam Hall CR-8 Wednesday 10:00 AM - 11:00 AM Database Systems #CMPC-5203Iqra khan Department of Information Technology Maryam Hall CR-5 Wednesday 11:40 AM - 12:40 PM Applied Physics #URCW-5201Naveed Ahmad Noor Department of Information Technology Maryam Hall CR-9 Wednesday 12:40 PM - 1:40 PM Object Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Information Technology Maryam Hall CR-5 Thursday 9:00 AM - 10:00 AM Database Systems #CMPC-5203Iqra khan Institute of Arts and Design JBN CR-203 Thursday 10:00 AM - 11:00 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology Maryam Hall CR-8 Thursday 1:00 PM - 2:00 PM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Friday 8:00 AM - 9:00 AM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Friday 10:50 AM - 12:20 PM Understanding of Holy Quran-II #URCG-5130 Muhammad Waqas Khawar Physics Hall Friday 2:00 PM - 3:00 PMSoftware Engineering #CMPC-5101Amna Tahir Department of Information Technology Maryam Hall CR-8",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 8:40 AM",
+                "subject": "8:00",
+                "course_code": "URCG-5132To",
+                "details": "be allocated Department of Mathematics ABN CR-68"
+            },
+            {
+                "day": "Monday",
+                "time": "9:30 AM - 10:50 AM",
+                "subject": "9:30 Pakistan Studies",
+                "course_code": "URCG-5128Ifra",
+                "details": "Badar IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Monday",
+                "time": "2:20 PM - 3:20 PM",
+                "subject": "2:20 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00",
+                "course_code": "URCM-5108Syda",
+                "details": "Faiqa Hassan Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applied Physics",
+                "course_code": "URCW-5201Naveed",
+                "details": "Ahmad Noor Institute of Arts and Design JBN CR-199"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Engineering",
+                "course_code": "CMPC-5101Amna",
+                "details": "Tahir Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00",
+                "course_code": "URCM-5108Syda",
+                "details": "Faiqa Hassan Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:40 AM - 12:40 PM",
+                "subject": "11:40 Applied Physics",
+                "course_code": "URCW-5201Naveed",
+                "details": "Ahmad Noor Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:40 PM - 1:40 PM",
+                "subject": "12:40 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Institute of Arts and Design JBN CR-203"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Friday",
+                "time": "10:50 AM - 12:20 PM",
+                "subject": "10:50 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130",
+                "details": "Muhammad Waqas Khawar Physics Hall"
+            },
+            {
+                "day": "Friday",
+                "time": "2:00 PM - 3:00 PM",
+                "subject": "2:00 Engineering",
+                "course_code": "CMPC-5101Amna",
+                "details": "Tahir Department of Information Technology Maryam Hall CR-8"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMArtificial Intelligence #CMPC-5207Taj Mahmood Department of Information Technology MAB CR-170 Monday 10:00 AM - 11:00 AM Information Security #CMPC-5206 (Practical)Ayesha Shahzad Department of Information Technology Maryam Hall CR-9 Monday 1:40 PM - 2:40 PMSoftware Engineering #CMPC-5101Saleha Nisar Department of History and Pakistan Studies ALB CR-63 Tuesday 9:00 AM - 10:00 AM Artificial Intelligence #CMPC-5207Taj Mahmood Department of Information Technology MAB CR-171 Tuesday 1:30 PM - 2:30 PMSoftware Engineering #CMPC-5101Saleha Nisar Department of Information Technology Maryam Hall CR-2 Wednesday 8:00 AM - 9:00 AM Calculus and Analytic Geometry (For Medical Students) #URCQ-5102 Aiman Department of Information Technology MAB CR-171 Wednesday 9:00 AM - 10:00 AM Calculus and Analytic Geometry (For Medical Students) #URCQ-5102 Aiman Department of Information Technology Maryam Hall CR-5 Wednesday 12:20 PM - 1:20 PM Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01 Wednesday 1:20 PM - 2:00 PMComputer Networks #CMPC-5208Rimsha Mushtaq Department of Information Technology MAB CR-171 Thursday 8:00 AM - 9:00 AMData Structures #CMPC-5205 (Practical)Laiba Shaheen Department of Information Technology MAB CR-171 Thursday 9:00 AM - 10:00 AM Data Structures #CMPC-5205Laiba Shaheen Department of Information Technology Maryam Hall CR-2 Thursday 10:00 AM - 10:40 AM Computer Networks #CMPC-5208Rimsha Mushtaq Department of Information Technology MAB CR-169 Thursday 12:10 PM - 1:40 PM Expository Writing #URCG-5119Sana Batool Pharmacy Hall Thursday 1:40 PM - 2:40 PMInformation Security #CMPC-5206 (Practical)Ayesha Shahzad Department of History and Pakistan Studies ALB CR-62 Friday 8:00 AM - 9:20 AMInformation Security #CMPC-5206Ayesha Shahzad Institute of Chemistry IAH CR-178 Friday 9:20 AM - 10:20 AM Data Structures #CMPC-5205Laiba Shaheen Department of Information Technology MAB CR-169 Friday 11:00 AM - 12:00 PM Data Structures #CMPC-5205 (Practical)Laiba Shaheen Department of Information Technology MAB CR-168 Friday 1:00 PM - 2:00 PMComputer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Intelligence",
+                "course_code": "CMPC-5207Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Information Security",
+                "course_code": "CMPC-5206",
+                "details": "(Practical)Ayesha Shahzad Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Monday",
+                "time": "1:40 PM - 2:40 PM",
+                "subject": "1:40 Engineering",
+                "course_code": "CMPC-5101Saleha",
+                "details": "Nisar Department of History and Pakistan Studies ALB CR-63"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Artificial Intelligence",
+                "course_code": "CMPC-5207Taj",
+                "details": "Mahmood Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:30 PM - 2:30 PM",
+                "subject": "1:30 Engineering",
+                "course_code": "CMPC-5101Saleha",
+                "details": "Nisar Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Calculus and Analytic Geometry (For Medical Students)",
+                "course_code": "URCQ-5102",
+                "details": "Aiman Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Calculus and Analytic Geometry (For Medical Students)",
+                "course_code": "URCQ-5102",
+                "details": "Aiman Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Computer Networks",
+                "course_code": "CMPC-5208",
+                "details": "(Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:00 PM",
+                "subject": "1:20 Networks",
+                "course_code": "CMPC-5208Rimsha",
+                "details": "Mushtaq Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Structures",
+                "course_code": "CMPC-5205",
+                "details": "(Practical)Laiba Shaheen Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Data Structures",
+                "course_code": "CMPC-5205Laiba",
+                "details": "Shaheen Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Computer Networks",
+                "course_code": "CMPC-5208Rimsha",
+                "details": "Mushtaq Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:10 PM - 1:40 PM",
+                "subject": "12:10 Expository Writing",
+                "course_code": "URCG-5119Sana",
+                "details": "Batool Pharmacy Hall"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:40 PM - 2:40 PM",
+                "subject": "1:40 Security",
+                "course_code": "CMPC-5206",
+                "details": "(Practical)Ayesha Shahzad Department of History and Pakistan Studies ALB CR-62"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:20 AM",
+                "subject": "8:00 Security",
+                "course_code": "CMPC-5206Ayesha",
+                "details": "Shahzad Institute of Chemistry IAH CR-178"
+            },
+            {
+                "day": "Friday",
+                "time": "9:20 AM - 10:20 AM",
+                "subject": "9:20 Data Structures",
+                "course_code": "CMPC-5205Laiba",
+                "details": "Shaheen Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Data Structures",
+                "course_code": "CMPC-5205",
+                "details": "(Practical)Laiba Shaheen Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Friday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Networks",
+                "course_code": "CMPC-5208",
+                "details": "(Practical)Ismael Mahaman Soule Department of Information Technology MAB L-01"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AM Programming Fundamentals #CMPC-5201 (Practical) Aoun Abbas Department of Information Technology MAB Cyber L-05 (FYP Lab) Monday 9:00 AM - 10:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab) Monday 12:00 PM - 1:20 PM Applications of Information and Communication Technologies #URCG-5123 Usma Bibi Department of Information Technology Maryam Hall CR-9 Tuesday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Fahim Ahmed Institute of Arts and Design JBN CR-209 Tuesday 9:00 AM - 10:00 AM Programming Fundamentals #CMPC-5201 (Practical) Aoun Abbas Department of Information Technology MAB L-01 Tuesday 10:00 AM - 11:00 AM Functional English #URCG-5118Wajiha Amjad Institute of Arts and Design JBN CR-206 Wednesday 8:40 AM - 9:40 AMProgramming Fundamentals #CMPC-5201Umer farooq Department of Information Technology MAB CR-170 Wednesday 11:00 AM - 12:00 PM Functional English #URCG-5118Wajiha Amjad Department of Physics IAH CR-185 Wednesday 12:00 PM - 12:40 PM Islamic Studies #URCG-5105Muhammad Abrar Department of Information Technology Maryam Hall CR-2 Thursday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Fahim Ahmed Department of Statistics AKM CR-84 Thursday 10:00 AM - 11:00 AM Mathematics I (For Medical Students) #URCM-5107 Muhammad Zain Yousaf Department of Information Technology MAB CR-171 Thursday 11:00 AM - 11:40 AM Islamic Studies #URCG-5105Muhammad Abrar Department of Information Technology Maryam Hall CR-5 Thursday 11:40 AM - 12:20 PM Understanding of Holy Quran-I #URCG-5129Asiya Batool Institute of Arts and Design JBN CR-209 Thursday 1:00 PM - 2:00 PM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB L-01 Friday 8:00 AM - 9:00 AM Mathematics I (For Medical Students) #URCM-5107 Muhammad Zain Yousaf Department of Statistics AKM CR-83 Friday 9:00 AM - 10:00 AM BUSB-6101 #IMehreen Zahid Department of Physics IAH CR-182 Friday 10:00 AM - 11:00 AM Programming Fundamentals #CMPC-5201Umer farooq Department of Information Technology MAB CR-167 Friday 11:40 AM - 12:40 PM BUSB-6101 #IMehreen Zahid Department of Information Technology Maryam Hall CR-5",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Aoun Abbas Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "Usma Bibi Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Fahim",
+                "details": "Ahmed Institute of Arts and Design JBN CR-209"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Aoun Abbas Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Functional English",
+                "course_code": "URCG-5118Wajiha",
+                "details": "Amjad Institute of Arts and Design JBN CR-206"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:40 AM - 9:40 AM",
+                "subject": "8:40 Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Functional English",
+                "course_code": "URCG-5118Wajiha",
+                "details": "Amjad Department of Physics IAH CR-185"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 12:40 PM",
+                "subject": "12:00 Islamic Studies",
+                "course_code": "URCG-5105Muhammad",
+                "details": "Abrar Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Fahim",
+                "details": "Ahmed Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Muhammad Zain Yousaf Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 11:40 AM",
+                "subject": "11:00 Islamic Studies",
+                "course_code": "URCG-5105Muhammad",
+                "details": "Abrar Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:40 AM - 12:20 PM",
+                "subject": "11:40 Understanding of Holy Quran-I",
+                "course_code": "URCG-5129Asiya",
+                "details": "Batool Institute of Arts and Design JBN CR-209"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB L-01"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Muhammad Zain Yousaf Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 BUSB-6101 #IMehreen Zahid Department of Physics IAH CR-182",
+                "course_code": null,
+                "details": ""
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Friday",
+                "time": "11:40 AM - 12:40 PM",
+                "subject": "11:40 BUSB-6101 #IMehreen Zahid Department of Information Technology Maryam Hall CR-5",
+                "course_code": null,
+                "details": ""
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8 Day Time Subject (Course Code)Teacher Room Monday 10:00 AM - 11:00 AM Database Administration and Management #ITCC-406 Aoun Abbas Department of Information Technology MAB CR-171 Monday 11:00 AM - 12:00 PM Cyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168 Monday 12:00 PM - 1:00 PM Final Year Project-II #CMPC-402Shafaan Khaliq Bhatti Department of Computer Science Smart Lab Monday 1:00 PM - 2:00 PMCitizenship #URCC-1010 Muhammad Zeeshan Idrees Department of Information Technology MAB CR-167 Tuesday 12:30 PM - 1:30 PM Database Administration and Management #ITCC-406 Aoun Abbas Department of Information Technology MAB CR-170 Wednesday 10:00 AM - 10:40 AM Translation of Holy Quran-IV #URCG-5111Faisal imran Physics Hall Wednesday 10:40 AM - 11:40 AM Database Administration and Management #ITCC-406 (Practical) Aoun Abbas Department of Information Technology Maryam Hall CR-9 Wednesday 12:00 PM - 1:00 PM Database Administration and Management #ITCC-406 (Practical) Aoun Abbas Department of Computer Science Smart Lab Wednesday 1:00 PM - 2:00 PMFinal Year Project-II #CMPC-402Shafaan Khaliq Bhatti Department of Computer Science Smart Lab Thursday 1:00 PM - 2:00 PMCitizenship #URCC-1010 Muhammad Zeeshan Idrees Department of Information Technology Maryam Hall CR-8 Friday 12:00 PM - 1:00 PM Cyber Security #ITCC-402Azhar Mushtaq Department of Information Technology MAB CR-168",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Aoun Abbas Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Monday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Cyber Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Final Year Project-II",
+                "course_code": "CMPC-402Shafaan",
+                "details": "Khaliq Bhatti Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00",
+                "course_code": "URCC-1010",
+                "details": "Muhammad Zeeshan Idrees Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:30 PM - 1:30 PM",
+                "subject": "12:30 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "Aoun Abbas Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Translation of Holy Quran-IV",
+                "course_code": "URCG-5111Faisal",
+                "details": "imran Physics Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:40 AM - 11:40 AM",
+                "subject": "10:40 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Aoun Abbas Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Database Administration and Management",
+                "course_code": "ITCC-406",
+                "details": "(Practical) Aoun Abbas Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Year Project-II",
+                "course_code": "CMPC-402Shafaan",
+                "details": "Khaliq Bhatti Department of Computer Science Smart Lab"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00",
+                "course_code": "URCC-1010",
+                "details": "Muhammad Zeeshan Idrees Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Friday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Cyber Security",
+                "course_code": "ITCC-402Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMTechnical and Business Writing #ENGL-302Wajiha Amjad Department of Information Technology Maryam Hall CR-9 Monday 9:00 AM - 10:00 AM Linear Algebra #MATH-5105Amna Bibi Department of Information Technology Maryam Hall CR-2 Monday 10:00 AM - 10:40 AM Translation of Holy Quran-III #URCG-5111Ahmad Bilal Department of Information Technology Maryam Hall CR-2 Tuesday 8:00 AM - 9:00 AMRouting and Switching #ITEC-414Zill e Haseeb Department of Political Science Maryam Hall CR-3 Tuesday 9:00 AM - 10:00 AM Artificial Intelligence #ITEC-416Rabia Zahid Department of Information Technology Maryam Hall CR-2 Wednesday 8:00 AM - 9:00 AMLinear Algebra #MATH-5105Amna Bibi Department of Information Technology Maryam Hall CR-5 Wednesday 10:00 AM - 11:00 AM Artificial Intelligence #ITEC-416Rabia Zahid Department of Information Technology MAB CR-171 Wednesday 12:40 PM - 1:40 PM Human Resource Management #BUSB-302 Dr. Muhammad Saqib Nawaz Department of Political Science Maryam Hall CR-4 Thursday 8:00 AM - 9:00 AMHuman Resource Management #BUSB-302 Dr. Muhammad Saqib Nawaz Department of Mathematics AKM CR-76 Thursday 9:00 AM - 10:00 AM Technical and Business Writing #ENGL-302Wajiha Amjad Department of Sociology and Criminology JHB CR-195 Thursday 11:00 AM - 12:00 PM Routing and Switching #ITEC-414Zill e Haseeb Department of Information Technology Maryam Hall CR-2 Thursday 2:00 PM - 3:00 PM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Information Technology MAB CR-169 Thursday 2:00 PM - 3:00 PM E-Commerce Applications Development #ITEC-401 Sikandar Choudry Department of Information Technology MAB CR-169",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 and Business Writing",
+                "course_code": "ENGL-302Wajiha",
+                "details": "Amjad Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Linear Algebra",
+                "course_code": "MATH-5105Amna",
+                "details": "Bibi Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 10:40 AM",
+                "subject": "10:00 Translation of Holy Quran-III",
+                "course_code": "URCG-5111Ahmad",
+                "details": "Bilal Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Artificial Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Wednesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Algebra",
+                "course_code": "MATH-5105Amna",
+                "details": "Bibi Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Artificial Intelligence",
+                "course_code": "ITEC-416Rabia",
+                "details": "Zahid Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:40 PM - 1:40 PM",
+                "subject": "12:40 Human Resource Management",
+                "course_code": "BUSB-302",
+                "details": "Dr. Muhammad Saqib Nawaz Department of Political Science Maryam Hall CR-4"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Resource Management",
+                "course_code": "BUSB-302",
+                "details": "Dr. Muhammad Saqib Nawaz Department of Mathematics AKM CR-76"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Technical and Business Writing",
+                "course_code": "ENGL-302Wajiha",
+                "details": "Amjad Department of Sociology and Criminology JHB CR-195"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Routing and Switching",
+                "course_code": "ITEC-414Zill",
+                "details": "e Haseeb Department of Information Technology Maryam Hall CR-2"
+            },
+            {
+                "day": "Thursday",
+                "time": "2:00 PM - 3:00 PM",
+                "subject": "2:00 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Thursday",
+                "time": "2:00 PM - 3:00 PM",
+                "subject": "2:00 E-Commerce Applications Development",
+                "course_code": "ITEC-401",
+                "details": "Sikandar Choudry Department of Information Technology MAB CR-169"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4 Day Time Subject (Course Code)Teacher Room Monday 12:00 PM - 1:00 PM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Monday 2:00 PM - 3:00 PMWeb Technologies #ITDC-5201Amna Safder Department of Information Technology MAB CR-168 Tuesday 9:00 AM - 10:00 AM Multivariable Calculus #MATH-5101Salma Naseer Department of Mathematics AKM CR-76 Tuesday 10:00 AM - 11:00 AM Cyber Security #ITDC-5202Ayesha Shahzad Department of Information Technology MAB CR-166 Tuesday 11:00 AM - 12:00 PM Linear Algebra #MATH-5102Salma Naseer Department of Information Technology Maryam Hall CR-9 Wednesday 10:00 AM - 11:00 AM Applied Physics #URCW-5201Muhammad Qasim Institute of Arts and Design JBN CR-209 Wednesday 12:20 PM - 1:20 PM Computer Organization & Assembly Language #CMPC-5209 Dr. Muhammad Kaleem Department of Information Technology MAB CR-167 Wednesday 1:20 PM - 2:20 PMWeb Technologies #ITDC-5201Amna Safder Department of Political Science Maryam Hall CR-3 Thursday 10:00 AM - 11:00 AM Multivariable Calculus #MATH-5101Salma Naseer Institute of Arts and Design JBN CR-205 Thursday 11:00 AM - 12:00 PM Linear Algebra #MATH-5102Salma Naseer Department of Information Technology Maryam Hall CR-8 Thursday 1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Qasim Department of Information Technology MAB CR-166 Friday 9:30 AM - 10:10 AM Translation of Holy Quran-II #URCG-5111Sana Tabusam Physics Hall Friday 10:20 AM - 11:20 AM Cyber Security #ITDC-5202Ayesha Shahzad Department of Information Technology Maryam Hall CR-8",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Monday",
+                "time": "2:00 PM - 3:00 PM",
+                "subject": "2:00 Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Multivariable Calculus",
+                "course_code": "MATH-5101Salma",
+                "details": "Naseer Department of Mathematics AKM CR-76"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Cyber Security",
+                "course_code": "ITDC-5202Ayesha",
+                "details": "Shahzad Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Tuesday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Linear Algebra",
+                "course_code": "MATH-5102Salma",
+                "details": "Naseer Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Applied Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Qasim Institute of Arts and Design JBN CR-209"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Computer Organization & Assembly Language",
+                "course_code": "CMPC-5209",
+                "details": "Dr. Muhammad Kaleem Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Technologies",
+                "course_code": "ITDC-5201Amna",
+                "details": "Safder Department of Political Science Maryam Hall CR-3"
+            },
+            {
+                "day": "Thursday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Multivariable Calculus",
+                "course_code": "MATH-5101Salma",
+                "details": "Naseer Institute of Arts and Design JBN CR-205"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Linear Algebra",
+                "course_code": "MATH-5102Salma",
+                "details": "Naseer Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Physics",
+                "course_code": "URCW-5201Muhammad",
+                "details": "Qasim Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Friday",
+                "time": "9:30 AM - 10:10 AM",
+                "subject": "9:30 Translation of Holy Quran-II",
+                "course_code": "URCG-5111Sana",
+                "details": "Tabusam Physics Hall"
+            },
+            {
+                "day": "Friday",
+                "time": "10:20 AM - 11:20 AM",
+                "subject": "10:20 Cyber Security",
+                "course_code": "ITDC-5202Ayesha",
+                "details": "Shahzad Department of Information Technology Maryam Hall CR-8"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMDigital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology MAB CR-166 Monday 9:30 AM - 10:50 AM Pakistan Studies #URCG-5128Ifra Badar IAH CR-175 (Chemistry Hall) Monday 10:50 AM - 12:20 PM Understanding of Holy Quran-II #URCG-5130Muhammad Ramzan Physics Hall Monday 12:20 PM - 1:20 PM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 9:00 AM - 10:00 AM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-166 Tuesday 10:00 AM - 11:00 AM Digital Logic and Design #CMPC-5204Nisar Ahmad Department of Information Technology Maryam Hall CR-9 Tuesday 12:00 PM - 1:00 PM Applied Physics #URCW-5201Adeel Younas Abid Department of Information Technology Maryam Hall CR-8 Tuesday 1:30 PM - 2:30 PMObject Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-170 Wednesday 9:20 AM - 10:00 AM Ethics-II #URCG-5132To be allocated Physics Hall Wednesday 10:00 AM - 11:00 AM Mathematics-II #URCM-5108To be allocated Department of Information Technology Maryam Hall CR-8 Wednesday 12:30 PM - 1:30 PM Database Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 8:00 AM - 9:00 AMMathematics-II #URCM-5108To be allocated Department of Information Technology Maryam Hall CR-5 Thursday 11:00 AM - 12:00 PM Database Systems #CMPC-5203Iqra khan Department of Information Technology MAB CR-167 Thursday 12:00 PM - 1:00 PM Object Oriented Programming #CMPC-5202 Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-166 Friday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Adeel Younas Abid Department of Information Technology MAB CR-168 Friday 9:00 AM - 10:00 AM Software Engineering #CMPC-5101Amna Tahir Department of Statistics AKM CR-84 Friday 10:00 AM - 11:00 AM Object Oriented Programming #CMPC-5202 (Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab) Friday 1:00 PM - 2:00 PMSoftware Engineering #CMPC-5101Amna Tahir Department of History and Pakistan Studies ALB CR-63 Friday 2:00 PM - 3:00 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed Department of Information Technology MAB L-01",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Monday",
+                "time": "9:30 AM - 10:50 AM",
+                "subject": "9:30 Pakistan Studies",
+                "course_code": "URCG-5128Ifra",
+                "details": "Badar IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Monday",
+                "time": "10:50 AM - 12:20 PM",
+                "subject": "10:50 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130Muhammad",
+                "details": "Ramzan Physics Hall"
+            },
+            {
+                "day": "Monday",
+                "time": "12:20 PM - 1:20 PM",
+                "subject": "12:20 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Digital Logic and Design",
+                "course_code": "CMPC-5204Nisar",
+                "details": "Ahmad Department of Information Technology Maryam Hall CR-9"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Applied Physics",
+                "course_code": "URCW-5201Adeel",
+                "details": "Younas Abid Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:30 PM - 2:30 PM",
+                "subject": "1:30 Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Wednesday",
+                "time": "9:20 AM - 10:00 AM",
+                "subject": "9:20 Ethics-II",
+                "course_code": "URCG-5132To",
+                "details": "be allocated Physics Hall"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Mathematics-II",
+                "course_code": "URCM-5108To",
+                "details": "be allocated Department of Information Technology Maryam Hall CR-8"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:30 PM - 1:30 PM",
+                "subject": "12:30 Database Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00",
+                "course_code": "URCM-5108To",
+                "details": "be allocated Department of Information Technology Maryam Hall CR-5"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Database Systems",
+                "course_code": "CMPC-5203Iqra",
+                "details": "khan Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "Dr. Hafiz Muhammad Imran Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Friday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Adeel",
+                "details": "Younas Abid Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Software Engineering",
+                "course_code": "CMPC-5101Amna",
+                "details": "Tahir Department of Statistics AKM CR-84"
+            },
+            {
+                "day": "Friday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Object Oriented Programming",
+                "course_code": "CMPC-5202",
+                "details": "(Practical) Rimsha Mushtaq Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Friday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 Engineering",
+                "course_code": "CMPC-5101Amna",
+                "details": "Tahir Department of History and Pakistan Studies ALB CR-63"
+            },
+            {
+                "day": "Friday",
+                "time": "2:00 PM - 3:00 PM",
+                "subject": "2:00 Systems",
+                "course_code": "CMPC-5203",
+                "details": "(Practical)Sehrish Naveed Department of Information Technology MAB L-01"
+            }
+        ]
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1 Day Time Subject (Course Code)Teacher Room Monday 8:00 AM - 9:00 AMApplied Physics #URCW-5201Sultan Mahmood Zangi Department of Information Technology MAB CR-169 Monday 9:00 AM - 10:00 AM BUSB-6101 #IFaaiz Yousuf Department of Information Technology Maryam Hall CR-9 Monday 10:00 AM - 11:00 AM Programming Fundamentals #CMPC-5201Umer farooq Institute of Arts and Design JBN CR-206 Tuesday 8:00 AM - 9:00 AMProgramming Fundamentals #CMPC-5201Umer farooq Department of Statistics AKM CR-83 Tuesday 9:00 AM - 10:00 AM BUSB-6101 #IFaaiz Yousuf Department of Sociology and Criminology JHB CR-197 Tuesday 10:00 AM - 11:00 AM Programming Fundamentals #CMPC-5201 (Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab) Tuesday 1:00 PM - 2:00 PMFunctional English #URCG-5118Arooge javed Department of History and Pakistan Studies ALB CR-62 Wednesday 12:00 PM - 1:00 PM Functional English #URCG-5118Arooge javed Department of History and Pakistan Studies ALB CR-63 Wednesday 1:00 PM - 1:40 PMUnderstanding of Holy Quran-I #URCG-5129Naeem Ullah Farooq Department of History and Pakistan Studies ALB CR-63 Wednesday 1:40 PM - 2:40 PM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 8:00 AM - 9:00 AM Mathematics I (For Medical Students) #URCM-5107 Maham Nageen Institute of Arts and Design JBN CR-203 Thursday 9:00 AM - 10:00 AM Applications of Information and Communication Technologies #URCG-5123 (Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 11:00 AM - 12:00 PM Programming Fundamentals #CMPC-5201 (Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab) Thursday 12:00 PM - 1:20 PM Applications of Information and Communication Technologies #URCG-5123 Usma Bibi Department of Mathematics AKM CR-79 Friday 9:00 AM - 10:00 AM Mathematics I (For Medical Students) #URCM-5107 Maham Nageen Department of Mathematics ABN CR-68 Friday 12:00 PM - 1:20 PM Islamic Studies #URCG-5105Ahmad Bilal Department of Information Technology MAB CR-171 Friday 1:20 PM - 2:20 PMApplied Physics #URCW-5201Sultan Mahmood Zangi Institute of Chemistry IAH CR-177",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Physics",
+                "course_code": "URCW-5201Sultan",
+                "details": "Mahmood Zangi Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Monday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 BUSB-6101 #IFaaiz Yousuf Department of Information Technology Maryam Hall CR-9",
+                "course_code": null,
+                "details": ""
+            },
+            {
+                "day": "Monday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Programming Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Institute of Arts and Design JBN CR-206"
+            },
+            {
+                "day": "Tuesday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Fundamentals",
+                "course_code": "CMPC-5201Umer",
+                "details": "farooq Department of Statistics AKM CR-83"
+            },
+            {
+                "day": "Tuesday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 BUSB-6101 #IFaaiz Yousuf Department of Sociology and Criminology JHB CR-197",
+                "course_code": null,
+                "details": ""
+            },
+            {
+                "day": "Tuesday",
+                "time": "10:00 AM - 11:00 AM",
+                "subject": "10:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Tuesday",
+                "time": "1:00 PM - 2:00 PM",
+                "subject": "1:00 English",
+                "course_code": "URCG-5118Arooge",
+                "details": "javed Department of History and Pakistan Studies ALB CR-62"
+            },
+            {
+                "day": "Wednesday",
+                "time": "12:00 PM - 1:00 PM",
+                "subject": "12:00 Functional English",
+                "course_code": "URCG-5118Arooge",
+                "details": "javed Department of History and Pakistan Studies ALB CR-63"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:00 PM - 1:40 PM",
+                "subject": "1:00 of Holy Quran-I",
+                "course_code": "URCG-5129Naeem",
+                "details": "Ullah Farooq Department of History and Pakistan Studies ALB CR-63"
+            },
+            {
+                "day": "Wednesday",
+                "time": "1:40 PM - 2:40 PM",
+                "subject": "1:40 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "8:00 AM - 9:00 AM",
+                "subject": "8:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Maham Nageen Institute of Arts and Design JBN CR-203"
+            },
+            {
+                "day": "Thursday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "(Practical) Ismael Mahaman Soule Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "11:00 AM - 12:00 PM",
+                "subject": "11:00 Programming Fundamentals",
+                "course_code": "CMPC-5201",
+                "details": "(Practical) Misbah Jabeen Department of Information Technology MAB Cyber L-05 (FYP Lab)"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 Applications of Information and Communication Technologies",
+                "course_code": "URCG-5123",
+                "details": "Usma Bibi Department of Mathematics AKM CR-79"
+            },
+            {
+                "day": "Friday",
+                "time": "9:00 AM - 10:00 AM",
+                "subject": "9:00 Mathematics I (For Medical Students)",
+                "course_code": "URCM-5107",
+                "details": "Maham Nageen Department of Mathematics ABN CR-68"
+            },
+            {
+                "day": "Friday",
+                "time": "12:00 PM - 1:20 PM",
+                "subject": "12:00 Islamic Studies",
+                "course_code": "URCG-5105Ahmad",
+                "details": "Bilal Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Friday",
+                "time": "1:20 PM - 2:20 PM",
+                "subject": "1:20 Physics",
+                "course_code": "URCW-5201Sultan",
+                "details": "Mahmood Zangi Institute of Chemistry IAH CR-177"
+            }
+        ]
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2 Day Time Subject (Course Code)Teacher Room Monday 1:00 PM - 3:00 PMCryptography #ITCC-7403 Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170 Tuesday 12:00 PM - 2:00 PM Distributed Computing #CSEC-706Dr. Muhammad Kaleem Department of Information Technology MAB CR-169 Wednesday 11:00 AM - 1:00 PM Intelligent Multi Agent systems #CSEC-736Dr. Humaira Ijaz Department of Information Technology MAB CR-166 Thursday 1:00 PM - 3:00 PMInformation Privacy and Security #ITCC-7404Azhar Mushtaq Department of Information Technology MAB CR-168 Friday 10:50 AM - 12:20 PM Understanding of Holy Quran-II #URCG-5130 Muhammad Waqas Khawar Physics Hall",
+        "classes": [
+            {
+                "day": "Monday",
+                "time": "1:00 PM - 3:00 PM",
+                "subject": "1:00",
+                "course_code": "ITCC-7403",
+                "details": "Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 2:00 PM",
+                "subject": "12:00 Distributed Computing",
+                "course_code": "CSEC-706Dr.",
+                "details": "Muhammad Kaleem Department of Information Technology MAB CR-169"
+            },
+            {
+                "day": "Wednesday",
+                "time": "11:00 AM - 1:00 PM",
+                "subject": "11:00 Intelligent Multi Agent systems",
+                "course_code": "CSEC-736Dr.",
+                "details": "Humaira Ijaz Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:00 PM - 3:00 PM",
+                "subject": "1:00 Privacy and Security",
+                "course_code": "ITCC-7404Azhar",
+                "details": "Mushtaq Department of Information Technology MAB CR-168"
+            },
+            {
+                "day": "Friday",
+                "time": "10:50 AM - 12:20 PM",
+                "subject": "10:50 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130",
+                "details": "Muhammad Waqas Khawar Physics Hall"
+            }
+        ]
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3 Day Time Subject (Course Code)Teacher Room Tuesday 12:00 PM - 2:00 PM Enterprise Data Center Design and Methodology #ITEC-705 Shafaan Khaliq Bhatti Department of Information Technology MAB CR-167 Thursday 12:00 PM - 2:00 PM Intelligent Agents Technology #CSEC-723Dr. Humaira Ijaz Department of Information Technology MAB CR-167",
+        "classes": [
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 2:00 PM",
+                "subject": "12:00 Enterprise Data Center Design and Methodology",
+                "course_code": "ITEC-705",
+                "details": "Shafaan Khaliq Bhatti Department of Information Technology MAB CR-167"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 2:00 PM",
+                "subject": "12:00 Intelligent Agents Technology",
+                "course_code": "CSEC-723Dr.",
+                "details": "Humaira Ijaz Department of Information Technology MAB CR-167"
+            }
+        ]
+    },
+    {
+        "program": "Ph D Information Technology Self Support 0 ( 2025-2028 ) Semester#2 Day Time Subject (Course Code)Teacher Room Tuesday 12:00 PM - 2:00 PM Special Topics in Artificial Intelligence #ITEC-804 Dr. Bushra Jamil Department of Information Technology MAB CR-166 Wednesday 10:20 AM - 11:50 AM Understanding of Holy Quran-II #URCG-5130Naeem Ullah Farooq IAH CR-175 (Chemistry Hall) Thursday 12:00 PM - 2:00 PM Applied Cryptography #ITEC-808 Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170 Friday 11:20 AM - 1:20 PM Advanced Research Methods #ITEC-702Dr. Muhammad Kaleem Department of Information Technology MAB CR-169",
+        "classes": [
+            {
+                "day": "Tuesday",
+                "time": "12:00 PM - 2:00 PM",
+                "subject": "12:00 Special Topics in Artificial Intelligence",
+                "course_code": "ITEC-804",
+                "details": "Dr. Bushra Jamil Department of Information Technology MAB CR-166"
+            },
+            {
+                "day": "Wednesday",
+                "time": "10:20 AM - 11:50 AM",
+                "subject": "10:20 Understanding of Holy Quran-II",
+                "course_code": "URCG-5130Naeem",
+                "details": "Ullah Farooq IAH CR-175 (Chemistry Hall)"
+            },
+            {
+                "day": "Thursday",
+                "time": "12:00 PM - 2:00 PM",
+                "subject": "12:00 Applied Cryptography",
+                "course_code": "ITEC-808",
+                "details": "Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Friday",
+                "time": "11:20 AM - 1:20 PM",
+                "subject": "11:20 Advanced Research Methods",
+                "course_code": "ITEC-702Dr.",
+                "details": "Muhammad Kaleem Department of Information Technology MAB CR-169"
+            }
+        ]
+    },
+    {
+        "program": "Ph D Information Technology Self Support 0 ( 2026-2029 ) Semester#1 Day Time Subject (Course Code)Teacher Room Wednesday 1:00 PM - 3:00 PMApplied Cryptography #ITEC-808 Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170 Thursday 1:20 PM - 3:20 PM Special Topics in Machine Learning #ITEC-803 Dr. Bushra Jamil Department of Information Technology MAB CR-171 Friday 11:00 AM - 1:00 PM Advance topics in Fog Computing #ITEC-709Dr. Humaira Ijaz Department of Information Technology MAB CR-167",
+        "classes": [
+            {
+                "day": "Wednesday",
+                "time": "1:00 PM - 3:00 PM",
+                "subject": "1:00 Cryptography",
+                "course_code": "ITEC-808",
+                "details": "Dr. Khalid Mahmood Aamir Department of Information Technology MAB CR-170"
+            },
+            {
+                "day": "Thursday",
+                "time": "1:20 PM - 3:20 PM",
+                "subject": "1:20 Special Topics in Machine Learning",
+                "course_code": "ITEC-803",
+                "details": "Dr. Bushra Jamil Department of Information Technology MAB CR-171"
+            },
+            {
+                "day": "Friday",
+                "time": "11:00 AM - 1:00 PM",
+                "subject": "11:00 Advance topics in Fog Computing",
+                "course_code": "ITEC-709Dr.",
+                "details": "Humaira Ijaz Department of Information Technology MAB CR-167"
+            }
+        ]
+    }
+]

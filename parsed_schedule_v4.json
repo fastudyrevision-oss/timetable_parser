@@ -1,0 +1,3539 @@
+[
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "8:00 AM - 9:30 AM",
+        "subject": "Ethics-II",
+        "course_code": "URCG-5132",
+        "teacher": "To be allocated",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:30 AM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Umar\nNissar Malik",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Amna Bibi",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Pakistan Studies",
+        "course_code": "URCG-5128",
+        "teacher": "Khalil Shah",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Tooba Fayyaz",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "11:20 AM - 12:20\nPM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Anam Naz",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Tooba Fayyaz",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Amna Bibi",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Statistics AKM CR-82"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "10:00 AM - 11:20\nAM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "10:00 AM - 12:00\nPM",
+        "subject": "Understanding of Holy Quran - I",
+        "course_code": "URCG-5129",
+        "teacher": "Abu Sufyan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Principles of Marketing",
+        "course_code": "BUSB-5107",
+        "teacher": "Dr. Muhammad\nMubushar",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Yasir Zaman",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "11:00 AM - 12:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Yasir Zaman",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Sadaf Nawaz",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Principles of Marketing",
+        "course_code": "BUSB-5107",
+        "teacher": "Dr. Muhammad\nMubushar",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Sadia Rafiq",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "9:20 AM - 10:50\nAM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Faizan Ahmad",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "10:50 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Ramzan",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Adeeba Rafi",
+        "room": "Department of Mathematics AKM\nCR-79"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Amna Tahir",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Pakistan Studies",
+        "course_code": "URCG-5128",
+        "teacher": "Ifra Badar",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "9:20 AM - 10:20\nAM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Anam Naz",
+        "room": "Department of Statistics AKM CR-85"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Amna Tahir",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Anam Naz",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "1:30 PM - 2:30 PM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Adeeba Rafi",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Yasir Zaman",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Aqsa Saleem",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Understanding of Holy Quran - I",
+        "course_code": "URCG-5129",
+        "teacher": "Hussain Akram\nmohayyodin",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "10:40 AM - 11:20\nAM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Ahmad Bilal",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "11:20 AM - 12:00\nPM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Ahmad Bilal",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "MOAZZAMA KHAN",
+        "room": "Department of Physics IAH CR-185"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "1:40 PM - 2:40 PM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Aqsa Saleem",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Principles of Marketing",
+        "course_code": "BUSB-5107",
+        "teacher": "Ayesha Bhakhtawar",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Ehsan Zakaullah",
+        "room": "Department of Political Science\nMaryam Hall CR-4"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Yasir Zaman",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "11:20 AM - 12:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "MOAZZAMA KHAN",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Ehsan Zakaullah",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "2:20 PM - 3:20 PM",
+        "subject": "Principles of Marketing",
+        "course_code": "BUSB-5107",
+        "teacher": "Ayesha Bhakhtawar",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "To be allocated",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Asma Sher",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Pakistan Studies",
+        "course_code": "URCG-5128",
+        "teacher": "Ifra Badar",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "9:20 AM - 10:20\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "10:20 AM - 11:50\nAM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Naeem Ullah Farooq",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Ashfaq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Asma Sher",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Anam Sahar",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "9:00 AM - 10:20\nAM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Sana Tabusam",
+        "room": "Institute of Arts and Design JBN\nCR-203"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Sultan Mahmood Zangi",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Sultan Mahmood Zangi",
+        "room": "Department of Physics IAH CR-186"
+    },
+    {
+        "program": "BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Usma Bibi",
+        "room": "Institute of Arts and Design JBN\nCR-201"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Wednesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Mr. Mudassar Iqbal",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Mr. Mudassar Iqbal",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Principles of Marketing",
+        "course_code": "BUSB-5107",
+        "teacher": "Saira Raheem",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Aleena Rehman",
+        "room": "Department of History and Pakistan\nStudies ALB CR-62"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Thursday",
+        "time": "12:00 PM - 12:40\nPM",
+        "subject": "Understanding of Holy Quran - I",
+        "course_code": "URCG-5129",
+        "teacher": "Naeem Ullah Farooq",
+        "room": "Institute of Arts and Design JBN\nCR-203"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Friday",
+        "time": "1:40 PM - 2:40 PM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Aleena Rehman",
+        "room": "Institute of Chemistry IAH CR-178"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Monday",
+        "time": "9:30 AM - 10:50\nAM",
+        "subject": "Civics and Community Engagement",
+        "course_code": "URCG-5125",
+        "teacher": "Bilal Tanveer",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Monday",
+        "time": "1:00 PM - 2:20 PM",
+        "subject": "Final Year Project II",
+        "course_code": "CMPC-6703",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Tuesday",
+        "time": "10:50 AM - 11:30\nAM",
+        "subject": "Translation of Holy Quran-IV",
+        "course_code": "URCG-5111",
+        "teacher": "Faisal imran",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Wednesday",
+        "time": "8:00 AM - 8:40 AM",
+        "subject": "Professional Practices",
+        "course_code": "URCS-6101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Wednesday",
+        "time": "9:00 AM - 9:40 AM",
+        "subject": "Professional Practices",
+        "course_code": "URCS-6101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Thursday",
+        "time": "12:10 PM - 1:30\nPM",
+        "subject": "Ideology and Constitution of Pakistan",
+        "course_code": "URCG-5122",
+        "teacher": "Ahsan Abdullah Malik",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Information Technology Infrastructure",
+        "course_code": "ITDC-6203",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Mobile Application Development I",
+        "course_code": "CSDE-6202",
+        "teacher": "Hamza Zaheer",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Monday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Web Engineering",
+        "course_code": "CSDE-6205",
+        "teacher": "Amna Safder",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )",
+        "day": "Tuesday",
+        "time": "9:30 AM - 10:50\nAM",
+        "subject": "Entrepreneurship",
+        "course_code": "URCG-5124",
+        "teacher": "Atia Bajwa",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Tuesday",
+        "time": "1:40 PM - 3:00 PM",
+        "subject": "Final Year Project I",
+        "course_code": "CMPC-6702",
+        "teacher": "Azhar Mushtaq",
+        "room": "Institute of Chemistry IAH CR-178"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Friday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Statistics AKM CR-85"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Technical & Business Writing",
+        "course_code": "ENGL-6101",
+        "teacher": "Naima Tassadiq",
+        "room": "Department of Sociology and\nCriminology JHB CR-197"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Friday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Civics and Community Engagement",
+        "course_code": "URCG-5125",
+        "teacher": "Yasir Iqbal Qureshi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Friday",
+        "time": "10:50 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Waqas\nKhawar",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Friday",
+        "time": "12:20 PM - 1:40\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Technical & Business Writing",
+        "course_code": "ENGL-6101",
+        "teacher": "Naima Tassadiq",
+        "room": "Department of Mathematics ABN\nCR-70"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Network Security",
+        "course_code": "ITDE-6216",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:20\nAM",
+        "subject": "Civics and Community Engagement",
+        "course_code": "URCG-5125",
+        "teacher": "Yasir Iqbal Qureshi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Wednesday",
+        "time": "12:40 PM - 1:20\nPM",
+        "subject": "Civics and Community Engagement",
+        "course_code": "URCG-5125",
+        "teacher": "Yasir Iqbal Qureshi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:40 PM",
+        "subject": "Professional Practices",
+        "course_code": "URCS-6101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Information Technology Infrastructure",
+        "course_code": "ITDC-6203",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Network Security",
+        "course_code": "ITDE-6216",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Thursday",
+        "time": "1:00 PM - 2:20 PM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Monday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Monday",
+        "time": "10:20 AM - 11:40\nAM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITDC-6201",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Mobile Application Development I",
+        "course_code": "CSDE-6202",
+        "teacher": "Hamza Zaheer",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mobile Application Development I",
+        "course_code": "CSDE-6202",
+        "teacher": "Hamza Zaheer",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Tuesday",
+        "time": "9:20 AM - 10:40\nAM",
+        "subject": "Foreign Language (Arabic/French etc.)",
+        "course_code": "URCA-5102",
+        "teacher": "Amjad Hussain",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Friday",
+        "time": "10:00 AM - 11:20\nAM",
+        "subject": "System and Network Administration",
+        "course_code": "ITDC-6202",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Mathematics ABN\nCR-70"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Friday",
+        "time": "11:20 AM - 12:20\nPM",
+        "subject": "UI/UX Designing",
+        "course_code": "ITDE-6218",
+        "teacher": "Usma Bibi",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Operating Systems",
+        "course_code": "CMPC-6201",
+        "teacher": "Abdul Rauf",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Wednesday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "UI/UX Designing",
+        "course_code": "ITDE-6218",
+        "teacher": "Usma Bibi",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Operating Systems",
+        "course_code": "CMPC-6201",
+        "teacher": "Abdul Rauf",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "System and Network Administration",
+        "course_code": "ITDC-6202",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Final Year Project-II",
+        "course_code": "CMPC-402",
+        "teacher": "Dr. Khalid Mahmood\nAamir",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )",
+        "day": "Tuesday",
+        "time": "10:50 AM - 11:30\nAM",
+        "subject": "Translation of Holy Quran-IV",
+        "course_code": "URCG-5111",
+        "teacher": "Faisal imran",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "11:40 AM - 12:40\nPM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Zubair Hanif",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "12:40 PM - 1:40\nPM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Final Year Project-II",
+        "course_code": "CMPC-402",
+        "teacher": "Dr. Khalid Mahmood\nAamir",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Zubair Hanif",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Computer Science\nSmart Lab"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Asad Nazar Awan",
+        "room": "Institute of Arts and Design JBN\nCR-199"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Atia Bajwa",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "9:40 AM - 10:40\nAM",
+        "subject": "Routing and Switching",
+        "course_code": "ITEC-414",
+        "teacher": "Zill e Haseeb",
+        "room": "Institute of Chemistry IAH CR-180"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Shamakh",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Routing and Switching",
+        "course_code": "ITEC-414",
+        "teacher": "Zill e Haseeb",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Atia Bajwa",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Shamakh",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Translation of Holy Quran-III",
+        "course_code": "URCG-5111",
+        "teacher": "Muhammad Abrar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Artificial Intelligence",
+        "course_code": "ITEC-416",
+        "teacher": "Rabia Zahid",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Asad Nazar Awan",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Dr. Muhammad Yaseen",
+        "room": "Department of History and Pakistan\nStudies ALB CR-62"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Assad Abbas Malik",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Wednesday",
+        "time": "8:00 AM - 8:40 AM",
+        "subject": "Translation of Holy Quran-II",
+        "course_code": "URCG-5111",
+        "teacher": "Asif ur Rehman",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Multivariable Calculus",
+        "course_code": "MATH-5101",
+        "teacher": "Mr. Mudassar Iqbal",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Wednesday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Computer Organization & Assembly Language",
+        "course_code": "CMPC-5209",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Assad Abbas Malik",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Thursday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Institute of Chemistry IAH CR-180"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Dr. Muhammad Yaseen",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Multivariable Calculus",
+        "course_code": "MATH-5101",
+        "teacher": "Mr. Mudassar Iqbal",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Friday",
+        "time": "9:20 AM - 10:20\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mobile Application Development",
+        "course_code": "ITEC-303",
+        "teacher": "Hamza Zaheer",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Cloud Computing",
+        "course_code": "ITEC-302",
+        "teacher": "Dr. Humaira Ijaz",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mobile Application Development",
+        "course_code": "ITEC-303",
+        "teacher": "Hamza Zaheer",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "12:10 PM - 1:10\nPM",
+        "subject": "Information Security",
+        "course_code": "CMPC-303",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "1:10 PM - 2:10 PM",
+        "subject": "Cloud Computing",
+        "course_code": "ITEC-302",
+        "teacher": "Dr. Humaira Ijaz",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "System and Network Administration",
+        "course_code": "ITCC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Sociology and\nCriminology JHB CR-197"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "11:20 AM - 12:20\nPM",
+        "subject": "System and Network Administration",
+        "course_code": "ITCC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Information Security",
+        "course_code": "CMPC-303",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "System and Network Administration",
+        "course_code": "ITCC-301",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:30 AM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Umar\nNissar Malik",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Naveed Ahmad Noor",
+        "room": "Institute of Arts and Design JBN\nCR-201"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Pakistan Studies",
+        "course_code": "URCG-5128",
+        "teacher": "Khalil Shah",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "11:20 AM - 12:20\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Syda Faiqa Hassan",
+        "room": "Department of Physics IAH CR-187"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Aisha Tehreem",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Syda Faiqa Hassan",
+        "room": "Department of Statistics AKM CR-85"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Naveed Ahmad Noor",
+        "room": "Department of Mathematics ABN\nCR-68"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Friday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Monday",
+        "time": "9:00 AM - 9:40 AM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Monday",
+        "time": "9:40 AM - 10:40\nAM",
+        "subject": "Calculus and Analytic Geometry (For Medical\nStudents)",
+        "course_code": "URCQ-5102",
+        "teacher": "Aiman",
+        "room": "Department of Statistics AKM CR-85"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Dr. Bushra Jamil",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Information Security",
+        "course_code": "CMPC-5206",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Tuesday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Mathematics AKM\nCR-76"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Tuesday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Artificial Intelligence",
+        "course_code": "CMPC-5207",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Dr. Bushra Jamil",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:30 AM",
+        "subject": "Expository Writing",
+        "course_code": "URCG-5119",
+        "teacher": "Sana Batool",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Information Security",
+        "course_code": "CMPC-5206",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Artificial Intelligence",
+        "course_code": "CMPC-5207",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Calculus and Analytic Geometry (For Medical\nStudents)",
+        "course_code": "URCQ-5102",
+        "teacher": "Aiman",
+        "room": "Department of Statistics AKM CR-81"
+    },
+    {
+        "program": "BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "12:40 PM - 1:40\nPM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Dr. Muhammad\nMubushar",
+        "room": "Department of Mathematics AKM\nCR-77"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "2:20 PM - 3:20 PM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:30 AM",
+        "subject": "Understanding of Holy Quran-I",
+        "course_code": "URCG-5129",
+        "teacher": "Asiya Batool",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Shamakh",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Fahim Ahmed",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Fahim Ahmed",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Shamakh",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Dr. Muhammad\nMubushar",
+        "room": "Department of Mathematics AKM\nCR-77"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Friday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Sadia Rafiq",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Yasir Iqbal Qureshi",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Final Year Project-II",
+        "course_code": "CMPC-402",
+        "teacher": "Dr. Bushra Jamil",
+        "room": "Department of Computer Science\nSmart Lab"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Zill e Haseeb",
+        "room": "Institute of Arts and Design JBN\nCR-209"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Wednesday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Translation of Holy Quran-IV",
+        "course_code": "URCG-5111",
+        "teacher": "Faisal imran",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Wednesday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Zill e Haseeb",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Amina Nawaz",
+        "room": "Department of Computer Science\nSmart Lab"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Yasir Iqbal Qureshi",
+        "room": "Department of Political Science\nMaryam Hall CR-4"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Artificial Intelligence",
+        "course_code": "ITEC-416",
+        "teacher": "Rabia Zahid",
+        "room": "Department of Mathematics AKM\nCR-79"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Hasnain Abid",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "11:40 AM - 12:40\nPM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Shoaib Mehmood",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Routing and Switching",
+        "course_code": "ITEC-414",
+        "teacher": "Zill e Haseeb",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "12:00 PM - 12:40\nPM",
+        "subject": "Translation of Holy Quran-III",
+        "course_code": "URCG-5111",
+        "teacher": "Naeem Ullah Farooq",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Shoaib Mehmood",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Adeeba Rafi",
+        "room": "Department of Mathematics AKM\nCR-77"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Routing and Switching",
+        "course_code": "ITEC-414",
+        "teacher": "Zill e Haseeb",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Hasnain Abid",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Friday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Friday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Adeeba Rafi",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Dr. Muhammad\nSamraiz",
+        "room": "Department of Statistics AKM CR-81"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Multivariable Calculus",
+        "course_code": "MATH-5101",
+        "teacher": "Salma Naseer",
+        "room": "Department of Mathematics AKM\nCR-76"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Computer Organization & Assembly Language",
+        "course_code": "CMPC-5209",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Tuesday",
+        "time": "9:20 AM - 10:20\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Assad Abbas Malik",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "11:40 AM - 12:40\nPM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "12:40 PM - 1:40\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Assad Abbas Malik",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Dr. Muhammad\nSamraiz",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "9:30 AM - 10:10\nAM",
+        "subject": "Translation of Holy Quran-II",
+        "course_code": "URCG-5111",
+        "teacher": "Sana Tabusam",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "10:10 AM - 11:10\nAM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "11:10 AM - 12:10\nPM",
+        "subject": "Multivariable Calculus",
+        "course_code": "MATH-5101",
+        "teacher": "Salma Naseer",
+        "room": "Department of Mathematics AKM\nCR-76"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "8:00 AM - 8:40 AM",
+        "subject": "Ethics-II",
+        "course_code": "URCG-5132",
+        "teacher": "To be allocated",
+        "room": "Department of Mathematics ABN\nCR-68"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "9:30 AM - 10:50\nAM",
+        "subject": "Pakistan Studies",
+        "course_code": "URCG-5128",
+        "teacher": "Ifra Badar",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "2:20 PM - 3:20 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Syda Faiqa Hassan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Naveed Ahmad Noor",
+        "room": "Institute of Arts and Design JBN\nCR-199"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "Syda Faiqa Hassan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Wednesday",
+        "time": "11:40 AM - 12:40\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Naveed Ahmad Noor",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Wednesday",
+        "time": "12:40 PM - 1:40\nPM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Institute of Arts and Design JBN\nCR-203"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Thursday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Friday",
+        "time": "10:50 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Waqas\nKhawar",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3",
+        "day": "Friday",
+        "time": "2:00 PM - 3:00 PM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Amna Tahir",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Information Security",
+        "course_code": "CMPC-5206",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "1:40 PM - 2:40 PM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Saleha Nisar",
+        "room": "Department of History and Pakistan\nStudies ALB CR-63"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Artificial Intelligence",
+        "course_code": "CMPC-5207",
+        "teacher": "Taj Mahmood",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "1:30 PM - 2:30 PM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Saleha Nisar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Calculus and Analytic Geometry (For Medical\nStudents)",
+        "course_code": "URCQ-5102",
+        "teacher": "Aiman",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Calculus and Analytic Geometry (For Medical\nStudents)",
+        "course_code": "URCQ-5102",
+        "teacher": "Aiman",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:00 PM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Laiba Shaheen",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Laiba Shaheen",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "12:10 PM - 1:40\nPM",
+        "subject": "Expository Writing",
+        "course_code": "URCG-5119",
+        "teacher": "Sana Batool",
+        "room": "Pharmacy Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "1:40 PM - 2:40 PM",
+        "subject": "Information Security",
+        "course_code": "CMPC-5206",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of History and Pakistan\nStudies ALB CR-62"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Friday",
+        "time": "8:00 AM - 9:20 AM",
+        "subject": "Information Security",
+        "course_code": "CMPC-5206",
+        "teacher": "Ayesha Shahzad",
+        "room": "Institute of Chemistry IAH CR-178"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Data Structures",
+        "course_code": "CMPC-5205",
+        "teacher": "Laiba Shaheen",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Computer Networks",
+        "course_code": "CMPC-5208",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Usma Bibi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Fahim Ahmed",
+        "room": "Institute of Arts and Design JBN\nCR-209"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Wajiha Amjad",
+        "room": "Institute of Arts and Design JBN\nCR-206"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Wednesday",
+        "time": "8:40 AM - 9:40 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1",
+        "day": "Wednesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Wajiha Amjad",
+        "room": "Department of Physics IAH CR-185"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Fahim Ahmed",
+        "room": "Department of Statistics AKM CR-84"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Muhammad Zain\nYousaf",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "11:00 AM - 11:40\nAM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Muhammad Abrar",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "11:40 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-I",
+        "course_code": "URCG-5129",
+        "teacher": "Asiya Batool",
+        "room": "Institute of Arts and Design JBN\nCR-209"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Thursday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Muhammad Zain\nYousaf",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Mehreen Zahid",
+        "room": "Department of Physics IAH CR-182"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Friday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Friday",
+        "time": "11:40 AM - 12:40\nPM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Mehreen Zahid",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8",
+        "day": "Monday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Muhammad Zeeshan\nIdrees",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Tuesday",
+        "time": "12:30 PM - 1:30\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Translation of Holy Quran-IV",
+        "course_code": "URCG-5111",
+        "teacher": "Faisal imran",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "10:40 AM - 11:40\nAM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Database Administration and Management",
+        "course_code": "ITCC-406",
+        "teacher": "Aoun Abbas",
+        "room": "Department of Computer Science\nSmart Lab"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Wednesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Final Year Project-II",
+        "course_code": "CMPC-402",
+        "teacher": "Shafaan Khaliq Bhatti",
+        "room": "Department of Computer Science\nSmart Lab"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Thursday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Citizenship",
+        "course_code": "URCC-1010",
+        "teacher": "Muhammad Zeeshan\nIdrees",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Friday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Cyber Security",
+        "course_code": "ITCC-402",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Wajiha Amjad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Amna Bibi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6",
+        "day": "Monday",
+        "time": "10:00 AM - 10:40\nAM",
+        "subject": "Translation of Holy Quran-III",
+        "course_code": "URCG-5111",
+        "teacher": "Ahmad Bilal",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Artificial Intelligence",
+        "course_code": "ITEC-416",
+        "teacher": "Rabia Zahid",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5105",
+        "teacher": "Amna Bibi",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Artificial Intelligence",
+        "course_code": "ITEC-416",
+        "teacher": "Rabia Zahid",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Wednesday",
+        "time": "12:40 PM - 1:40\nPM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Dr. Muhammad Saqib\nNawaz",
+        "room": "Department of Political Science\nMaryam Hall CR-4"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Human Resource Management",
+        "course_code": "BUSB-302",
+        "teacher": "Dr. Muhammad Saqib\nNawaz",
+        "room": "Department of Mathematics AKM\nCR-76"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Technical and Business Writing",
+        "course_code": "ENGL-302",
+        "teacher": "Wajiha Amjad",
+        "room": "Department of Sociology and\nCriminology JHB CR-195"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Routing and Switching",
+        "course_code": "ITEC-414",
+        "teacher": "Zill e Haseeb",
+        "room": "Department of Information\nTechnology Maryam Hall CR-2"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "2:00 PM - 3:00 PM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Thursday",
+        "time": "2:00 PM - 3:00 PM",
+        "subject": "E-Commerce Applications Development",
+        "course_code": "ITEC-401",
+        "teacher": "Sikandar Choudry",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Computer Organization & Assembly Language",
+        "course_code": "CMPC-5209",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4",
+        "day": "Monday",
+        "time": "2:00 PM - 3:00 PM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Tuesday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Salma Naseer",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Qasim",
+        "room": "Institute of Arts and Design JBN\nCR-209"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Computer Organization & Assembly Language",
+        "course_code": "CMPC-5209",
+        "teacher": "Dr. Muhammad Kaleem",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Wednesday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Web Technologies",
+        "course_code": "ITDC-5201",
+        "teacher": "Amna Safder",
+        "room": "Department of Political Science\nMaryam Hall CR-3"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Multivariable Calculus",
+        "course_code": "MATH-5101",
+        "teacher": "Salma Naseer",
+        "room": "Institute of Arts and Design JBN\nCR-205"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Linear Algebra",
+        "course_code": "MATH-5102",
+        "teacher": "Salma Naseer",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Thursday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Muhammad Qasim",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "9:30 AM - 10:10\nAM",
+        "subject": "Translation of Holy Quran-II",
+        "course_code": "URCG-5111",
+        "teacher": "Sana Tabusam",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Friday",
+        "time": "10:20 AM - 11:20\nAM",
+        "subject": "Cyber Security",
+        "course_code": "ITDC-5202",
+        "teacher": "Ayesha Shahzad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "10:50 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Ramzan",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Monday",
+        "time": "12:20 PM - 1:20\nPM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Digital Logic and Design",
+        "course_code": "CMPC-5204",
+        "teacher": "Nisar Ahmad",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Adeel Younas Abid",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Tuesday",
+        "time": "1:30 PM - 2:30 PM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "9:20 AM - 10:00\nAM",
+        "subject": "Ethics-II",
+        "course_code": "URCG-5132",
+        "teacher": "To be allocated",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "To be allocated",
+        "room": "Department of Information\nTechnology Maryam Hall CR-8"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Wednesday",
+        "time": "12:30 PM - 1:30\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mathematics-II",
+        "course_code": "URCM-5108",
+        "teacher": "To be allocated",
+        "room": "Department of Information\nTechnology Maryam Hall CR-5"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Iqra khan",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:00\nPM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Dr. Hafiz Muhammad\nImran",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "Unknown Program",
+        "day": "Friday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Adeel Younas Abid",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Object Oriented Programming",
+        "course_code": "CMPC-5202",
+        "teacher": "Rimsha Mushtaq",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Software Engineering",
+        "course_code": "CMPC-5101",
+        "teacher": "Amna Tahir",
+        "room": "Department of History and Pakistan\nStudies ALB CR-63"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Friday",
+        "time": "2:00 PM - 3:00 PM",
+        "subject": "Database Systems",
+        "course_code": "CMPC-5203",
+        "teacher": "Sehrish Naveed",
+        "room": "Department of Information\nTechnology MAB L-01"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Sultan Mahmood Zangi",
+        "room": "Department of Information\nTechnology MAB CR-169"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Faaiz Yousuf",
+        "room": "Department of Information\nTechnology Maryam Hall CR-9"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Monday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Institute of Arts and Design JBN\nCR-206"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Umer farooq",
+        "room": "Department of Statistics AKM CR-83"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "BUSB-6101",
+        "course_code": "",
+        "teacher": "Faaiz Yousuf",
+        "room": "Department of Sociology and\nCriminology JHB CR-197"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "10:00 AM - 11:00\nAM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1",
+        "day": "Tuesday",
+        "time": "1:00 PM - 2:00 PM",
+        "subject": "Functional English",
+        "course_code": "URCG-5118",
+        "teacher": "Arooge javed",
+        "room": "Department of History and Pakistan\nStudies ALB CR-62"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Wednesday",
+        "time": "1:00 PM - 1:40 PM",
+        "subject": "Understanding of Holy Quran-I",
+        "course_code": "URCG-5129",
+        "teacher": "Naeem Ullah Farooq",
+        "room": "Department of History and Pakistan\nStudies ALB CR-63"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Wednesday",
+        "time": "1:40 PM - 2:40 PM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Thursday",
+        "time": "8:00 AM - 9:00 AM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Maham Nageen",
+        "room": "Institute of Arts and Design JBN\nCR-203"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Thursday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Ismael Mahaman Soule",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Thursday",
+        "time": "11:00 AM - 12:00\nPM",
+        "subject": "Programming Fundamentals",
+        "course_code": "CMPC-5201",
+        "teacher": "Misbah Jabeen",
+        "room": "Department of Information\nTechnology MAB CyberL-05 (FYP\nLab)"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Thursday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "Applications of Information and\nCommunication Technologies",
+        "course_code": "URCG-5123",
+        "teacher": "Usma Bibi",
+        "room": "Department of Mathematics AKM\nCR-79"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Friday",
+        "time": "9:00 AM - 10:00\nAM",
+        "subject": "Mathematics I (For Medical Students)",
+        "course_code": "URCM-5107",
+        "teacher": "Maham Nageen",
+        "room": "Department of Mathematics ABN\nCR-68"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Friday",
+        "time": "12:00 PM - 1:20\nPM",
+        "subject": "Islamic Studies",
+        "course_code": "URCG-5105",
+        "teacher": "Ahmad Bilal",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Friday",
+        "time": "1:20 PM - 2:20 PM",
+        "subject": "Applied Physics",
+        "course_code": "URCW-5201",
+        "teacher": "Sultan Mahmood Zangi",
+        "room": "Institute of Chemistry IAH CR-177"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2",
+        "day": "Monday",
+        "time": "1:00 PM - 3:00 PM",
+        "subject": "Cryptography",
+        "course_code": "ITCC-7403",
+        "teacher": "Dr. Khalid Mahmood\nAamir",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Wednesday",
+        "time": "11:00 AM - 1:00\nPM",
+        "subject": "Intelligent Multi Agent systems",
+        "course_code": "CSEC-736",
+        "teacher": "Dr. Humaira Ijaz",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Thursday",
+        "time": "1:00 PM - 3:00 PM",
+        "subject": "Information Privacy and Security",
+        "course_code": "ITCC-7404",
+        "teacher": "Azhar Mushtaq",
+        "room": "Department of Information\nTechnology MAB CR-168"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Friday",
+        "time": "10:50 AM - 12:20\nPM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Muhammad Waqas\nKhawar",
+        "room": "Physics Hall"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Tuesday",
+        "time": "12:00 PM - 2:00\nPM",
+        "subject": "Enterprise Data Center Design and\nMethodology",
+        "course_code": "ITEC-705",
+        "teacher": "Shafaan Khaliq Bhatti",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Thursday",
+        "time": "12:00 PM - 2:00\nPM",
+        "subject": "Intelligent Agents Technology",
+        "course_code": "CSEC-723",
+        "teacher": "Dr. Humaira Ijaz",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Tuesday",
+        "time": "12:00 PM - 2:00\nPM",
+        "subject": "Special Topics in Artificial Intelligence",
+        "course_code": "ITEC-804",
+        "teacher": "Dr. Bushra Jamil",
+        "room": "Department of Information\nTechnology MAB CR-166"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Wednesday",
+        "time": "10:20 AM - 11:50\nAM",
+        "subject": "Understanding of Holy Quran-II",
+        "course_code": "URCG-5130",
+        "teacher": "Naeem Ullah Farooq",
+        "room": "IAH CR-175 (Chemistry Hall)"
+    },
+    {
+        "program": "MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3",
+        "day": "Thursday",
+        "time": "12:00 PM - 2:00\nPM",
+        "subject": "Applied Cryptography",
+        "course_code": "ITEC-808",
+        "teacher": "Dr. Khalid Mahmood\nAamir",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "PhD Information Technology Self Support 0 ( 2026-2029 ) Semester#1",
+        "day": "Wednesday",
+        "time": "1:00 PM - 3:00 PM",
+        "subject": "Applied Cryptography",
+        "course_code": "ITEC-808",
+        "teacher": "Dr. Khalid Mahmood\nAamir",
+        "room": "Department of Information\nTechnology MAB CR-170"
+    },
+    {
+        "program": "PhD Information Technology Self Support 0 ( 2026-2029 ) Semester#1",
+        "day": "Thursday",
+        "time": "1:20 PM - 3:20 PM",
+        "subject": "Special Topics in Machine Learning",
+        "course_code": "ITEC-803",
+        "teacher": "Dr. Bushra Jamil",
+        "room": "Department of Information\nTechnology MAB CR-171"
+    },
+    {
+        "program": "PhD Information Technology Self Support 0 ( 2026-2029 ) Semester#1",
+        "day": "Friday",
+        "time": "11:00 AM - 1:00\nPM",
+        "subject": "Advance topics in Fog Computing",
+        "course_code": "ITEC-709",
+        "teacher": "Dr. Humaira Ijaz",
+        "room": "Department of Information\nTechnology MAB CR-167"
+    }
+]

@@ -1,0 +1,2456 @@
+
+
+Department Program Schedules
+Report generated on: Saturday, 07 March 2026 at 06:50:41 PM
+Schedule for: BS in Cyber Security Regular 0 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:30 AMEthics-II #URCG-5132To be allocatedIAH CR-175 (Chemistry Hall)
+Monday
+10:00 AM - 11:00
+AM
+Object Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Monday
+11:00 AM - 12:00
+PM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-166
+Tuesday8:00 AM - 9:30 AMUnderstanding of Holy Quran-II #URCG-5130
+Muhammad Umar
+Nissar Malik
+Pharmacy Hall
+Tuesday
+10:00 AM - 11:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam Sahar
+Department of Information
+Technology MAB CR-171
+Tuesday
+11:00 AM - 12:00
+PM
+Mathematics-II #URCM-5108Amna Bibi
+Department of Information
+Technology MAB CR-171
+Wednesday8:00 AM - 9:20 AMPakistan Studies #URCG-5128Khalil ShahPharmacy Hall
+Wednesday
+10:20 AM - 11:20
+AM
+Database Systems #CMPC-5203 (Practical)Tooba Fayyaz
+Department of Information
+Technology MAB L-01
+Wednesday
+11:20 AM - 12:20
+PM
+Software Engineering #CMPC-5101Anam Naz
+Department of Information
+Technology MAB CR-167
+Wednesday
+12:20 PM - 1:20
+PM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-171
+Thursday8:00 AM - 9:00 AMDatabase Systems #CMPC-5203 (Practical)Tooba Fayyaz
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+
+Thursday
+9:00 AM - 10:00
+AM
+Software Engineering #CMPC-5101Anam Naz
+Department of Information
+Technology MAB CR-171
+Thursday
+10:00 AM - 11:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-170
+Thursday
+11:00 AM - 12:00
+PM
+Applied Physics #URCW-5201Muhammad AshfaqDepartment of Statistics AKM CR-84
+Thursday
+12:00 PM - 1:00
+PM
+Mathematics-II #URCM-5108Amna Bibi
+Department of Information
+Technology MAB CR-169
+Friday8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology MAB CR-167
+Friday
+9:00 AM - 10:00
+AM
+Applied Physics #URCW-5201Muhammad AshfaqDepartment of Statistics AKM CR-82
+Friday
+10:00 AM - 11:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam Sahar
+Department of Information
+Technology MAB L-01
+Friday
+12:00 PM - 1:00
+PM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-166
+Schedule for: BS in Cyber Security Regular 0 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB L-01
+Monday
+9:00 AM - 10:00
+AM
+Programming Fundamentals #CMPC-5201Taj Mahmood
+Department of Information
+Technology MAB CR-170
+Monday
+10:00 AM - 11:20
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Sikandar Choudry
+Department of Information
+Technology MAB L-01
+
+Tuesday
+9:00 AM - 10:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Sadaf Nawaz
+Department of Information
+Technology MAB CR-167
+Tuesday
+10:00 AM - 12:00
+PM
+Understanding of Holy Quran - I #URCG-5129Abu Sufyan
+Department of Information
+Technology Maryam Hall CR-2
+Tuesday
+12:00 PM - 1:00
+PM
+Principles of Marketing #BUSB-5107
+Dr. Muhammad
+Mubushar
+Department of Statistics AKM CR-84
+Wednesday8:00 AM - 9:00 AMApplied Physics #URCW-5201Yasir Zaman
+Department of Information
+Technology MAB CR-169
+Wednesday
+10:00 AM - 11:00
+AM
+Programming Fundamentals #CMPC-5201Taj Mahmood
+Department of Information
+Technology MAB CR-170
+Wednesday
+11:00 AM - 12:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+Sikandar Choudry
+Department of Information
+Technology MAB CR-171
+Thursday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB L-01
+Thursday
+9:00 AM - 10:00
+AM
+Applied Physics #URCW-5201Yasir Zaman
+Department of Information
+Technology Maryam Hall CR-9
+Thursday
+10:00 AM - 11:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Sadaf Nawaz
+Department of Information
+Technology MAB CR-167
+Thursday
+11:00 AM - 12:00
+PM
+Principles of Marketing #BUSB-5107
+Dr. Muhammad
+Mubushar
+Department of Information
+Technology MAB CR-171
+Friday8:00 AM - 9:20 AMIslamic Studies #URCG-5105Sadia RafiqIAH CR-175 (Chemistry Hall)
+Friday
+9:20 AM - 10:50
+AM
+Functional English #URCG-5118Faizan AhmadIAH CR-175 (Chemistry Hall)
+Schedule for: BS in Cyber Security Self Support 1 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+
+Monday8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology MAB CR-171
+Monday
+9:00 AM - 10:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam Sahar
+Department of Information
+Technology MAB L-01
+Monday
+10:50 AM - 12:20
+PM
+Understanding of Holy Quran-II #URCG-5130Muhammad RamzanPhysics Hall
+Monday
+12:20 PM - 1:20
+PM
+Mathematics-II #URCM-5108Adeeba Rafi
+Department of Mathematics AKM
+CR-79
+Monday1:20 PM - 2:20 PMDatabase Systems #CMPC-5203Iqra khan
+Department of Information
+Technology Maryam Hall CR-5
+Tuesday
+9:00 AM - 10:00
+AM
+Object Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology Maryam Hall CR-8
+Tuesday
+12:00 PM - 1:00
+PM
+Database Systems #CMPC-5203 (Practical)Amna Tahir
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Ashfaq
+Department of Information
+Technology Maryam Hall CR-8
+Tuesday1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Ashfaq
+Department of Information
+Technology Maryam Hall CR-8
+Wednesday8:00 AM - 9:20 AMPakistan Studies #URCG-5128Ifra BadarIAH CR-175 (Chemistry Hall)
+Wednesday
+9:20 AM - 10:20
+AM
+Software Engineering #CMPC-5101Anam NazDepartment of Statistics AKM CR-85
+Wednesday
+11:00 AM - 12:00
+PM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday1:20 PM - 2:20 PMDatabase Systems #CMPC-5203 (Practical)Amna Tahir
+Department of Information
+Technology MAB L-01
+Thursday8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Anam NazDepartment of Statistics AKM CR-83
+Thursday
+10:00 AM - 11:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam Sahar
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+
+Thursday
+11:00 AM - 12:30
+PM
+Ethics-II #URCG-5132To be allocatedIAH CR-175 (Chemistry Hall)
+Thursday1:30 PM - 2:30 PMDigital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology Maryam Hall CR-5
+Friday
+9:00 AM - 10:00
+AM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-170
+Friday
+10:00 AM - 11:00
+AM
+Mathematics-II #URCM-5108Adeeba Rafi
+Department of Information
+Technology MAB CR-170
+Schedule for: BS in Cyber Security Self Support 1 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMApplied Physics #URCW-5201Yasir Zaman
+Department of Political Science
+Maryam Hall CR-3
+Monday
+11:00 AM - 12:00
+PM
+Programming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology Maryam Hall CR-8
+Tuesday
+9:00 AM - 10:00
+AM
+Functional English #URCG-5118Aqsa Saleem
+Department of Information
+Technology Maryam Hall CR-9
+Tuesday
+10:00 AM - 10:40
+AM
+Understanding of Holy Quran - I #URCG-5129
+Hussain Akram
+mohayyodin
+Department of Statistics AKM CR-83
+Tuesday
+10:40 AM - 11:20
+AM
+Islamic Studies #URCG-5105Ahmad Bilal
+Department of Information
+Technology MAB CR-170
+Tuesday
+11:20 AM - 12:00
+PM
+Islamic Studies #URCG-5105Ahmad Bilal
+Department of Information
+Technology MAB CR-170
+Wednesday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB L-01
+
+Wednesday
+9:00 AM - 10:00
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+MOAZZAMA KHAN
+Department of Information
+Technology MAB L-01
+Wednesday
+11:00 AM - 12:00
+PM
+Programming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology MAB CR-170
+Wednesday
+12:00 PM - 1:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+MOAZZAMA KHANDepartment of Physics IAH CR-185
+Wednesday1:40 PM - 2:40 PMFunctional English #URCG-5118Aqsa Saleem
+Department of Information
+Technology Maryam Hall CR-5
+Thursday
+9:00 AM - 10:00
+AM
+Principles of Marketing #BUSB-5107Ayesha Bhakhtawar
+Department of Political Science
+Maryam Hall CR-3
+Thursday
+10:00 AM - 11:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Ehsan Zakaullah
+Department of Political Science
+Maryam Hall CR-4
+Thursday
+12:00 PM - 1:00
+PM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Friday
+10:20 AM - 11:20
+AM
+Applied Physics #URCW-5201Yasir Zaman
+Department of Information
+Technology MAB CR-169
+Friday
+11:20 AM - 12:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+MOAZZAMA KHAN
+Department of Information
+Technology MAB L-01
+Friday
+12:20 PM - 1:20
+PM
+Mathematics I (For Medical Students)
+#URCM-5107
+Ehsan Zakaullah
+Department of Political Science
+Maryam Hall CR-3
+Friday2:20 PM - 3:20 PMPrinciples of Marketing #BUSB-5107Ayesha Bhakhtawar
+Department of Information
+Technology MAB CR-166
+Schedule for: BS in Cyber Security Self Support 2 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+
+Monday8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Aisha Tehreem
+Department of Information
+Technology Maryam Hall CR-8
+Monday
+9:00 AM - 10:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-171
+Monday
+10:00 AM - 11:00
+AM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology Maryam Hall CR-8
+Monday
+11:00 AM - 12:00
+PM
+Mathematics-II #URCM-5108To be allocated
+Department of Information
+Technology MAB CR-171
+Tuesday8:00 AM - 9:00 AMObject Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology MAB L-01
+Tuesday
+9:00 AM - 10:00
+AM
+Digital Logic and Design #CMPC-5204Nisar AhmadDepartment of Statistics AKM CR-84
+Tuesday
+10:00 AM - 11:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology Maryam Hall CR-8
+Tuesday
+12:00 PM - 1:00
+PM
+Applied Physics #URCW-5201Muhammad Ashfaq
+Department of Information
+Technology Maryam Hall CR-9
+Tuesday1:00 PM - 2:00 PMDatabase Systems #CMPC-5203 (Practical)Asma Sher
+Department of Information
+Technology MAB L-01
+Wednesday8:00 AM - 9:20 AMPakistan Studies #URCG-5128Ifra BadarIAH CR-175 (Chemistry Hall)
+Wednesday
+9:20 AM - 10:20
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam Sahar
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Wednesday
+10:20 AM - 11:50
+AM
+Understanding of Holy Quran-II #URCG-5130Naeem Ullah FarooqIAH CR-175 (Chemistry Hall)
+Thursday8:00 AM - 9:00 AMSoftware Engineering #CMPC-5101Aisha Tehreem
+Department of Information
+Technology MAB CR-168
+Thursday
+9:00 AM - 10:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Anam SaharDepartment of Statistics AKM CR-84
+Thursday
+10:00 AM - 11:00
+AM
+Applied Physics #URCW-5201Muhammad Ashfaq
+Department of Information
+Technology Maryam Hall CR-5
+
+Thursday
+11:00 AM - 12:30
+PM
+Ethics-II #URCG-5132To be allocatedIAH CR-175 (Chemistry Hall)
+Friday
+9:00 AM - 10:00
+AM
+Database Systems #CMPC-5203 (Practical)Asma Sher
+Department of Information
+Technology MAB CR-171
+Friday
+11:00 AM - 12:00
+PM
+Object Oriented Programming #CMPC-5202Anam Sahar
+Department of Information
+Technology MAB CR-171
+Schedule for: BS in Cyber Security Self Support 2 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+9:00 AM - 10:20
+AM
+Islamic Studies #URCG-5105Sana Tabusam
+Institute of Arts and Design JBN
+CR-203
+Monday
+12:00 PM - 1:00
+PM
+Programming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology MAB CR-170
+Monday1:00 PM - 2:00 PMApplied Physics #URCW-5201Sultan Mahmood Zangi
+Department of Information
+Technology MAB CR-166
+Tuesday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday
+9:00 AM - 10:00
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday
+10:00 AM - 11:00
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB L-01
+Tuesday
+11:00 AM - 12:00
+PM
+Applied Physics #URCW-5201Sultan Mahmood ZangiDepartment of Physics IAH CR-186
+Tuesday
+12:00 PM - 1:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+Usma Bibi
+Institute of Arts and Design JBN
+CR-201
+
+Wednesday8:00 AM - 9:00 AMPrinciples of Marketing #BUSB-5107Saira Raheem
+Department of Mathematics AKM
+CR-77
+Wednesday
+12:00 PM - 1:00
+PM
+Programming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology MAB CR-170
+Wednesday1:20 PM - 2:20 PM
+Mathematics I (For Medical Students)
+#URCM-5107
+Mr. Mudassar Iqbal
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday1:20 PM - 2:20 PM
+Mathematics I (For Medical Students)
+#URCM-5107
+Mr. Mudassar Iqbal
+Department of Information
+Technology Maryam Hall CR-9
+Thursday
+9:00 AM - 10:00
+AM
+Principles of Marketing #BUSB-5107Saira Raheem
+Department of Information
+Technology MAB CR-168
+Thursday
+11:00 AM - 12:00
+PM
+Functional English #URCG-5118Aleena Rehman
+Department of History and Pakistan
+Studies ALB CR-62
+Thursday
+12:00 PM - 12:40
+PM
+Understanding of Holy Quran - I #URCG-5129Naeem Ullah Farooq
+Institute of Arts and Design JBN
+CR-203
+Friday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Saleha Nisar
+Department of Information
+Technology MAB L-01
+Friday1:40 PM - 2:40 PMFunctional English #URCG-5118Aleena RehmanInstitute of Chemistry IAH CR-178
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )
+Semester...
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+9:30 AM - 10:50
+AM
+Civics and Community Engagement
+#URCG-5125
+Bilal TanveerPharmacy Hall
+Monday1:00 PM - 2:20 PMFinal Year Project II #CMPC-6703Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Tuesday
+10:50 AM - 11:30
+AM
+Translation of Holy Quran-IV #URCG-5111Faisal imranPhysics Hall
+
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2024-2026 )
+...
+DayTimeSubject (Course Code)TeacherRoom
+Wednesday8:00 AM - 8:40 AMProfessional Practices #URCS-6101Aisha Tehreem
+Department of Information
+Technology MAB CR-167
+Wednesday9:00 AM - 9:40 AMProfessional Practices #URCS-6101Aisha Tehreem
+Department of Information
+Technology Maryam Hall CR-2
+Thursday
+12:10 PM - 1:30
+PM
+Ideology and Constitution of Pakistan
+#URCG-5122
+Ahsan Abdullah MalikPhysics Hall
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )
+Semester...
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+10:00 AM - 11:00
+AM
+Information Technology Infrastructure
+#ITDC-6203
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Monday
+11:00 AM - 12:00
+PM
+Mobile Application Development I
+#CSDE-6202
+Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Monday1:00 PM - 2:00 PMWeb Engineering #CSDE-6205Amna Safder
+Department of Information
+Technology MAB CR-171
+Tuesday8:00 AM - 9:20 AM
+Database Administration and Management
+#ITDC-6201
+Amina Nawaz
+Department of Information
+Technology Maryam Hall CR-5
+Tuesday
+9:30 AM - 10:50
+AM
+Entrepreneurship #URCG-5124Atia BajwaPhysics Hall
+
+Tuesday
+11:00 AM - 12:00
+PM
+Mobile Application Development I
+#CSDE-6202
+Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Tuesday1:40 PM - 3:00 PMFinal Year Project I #CMPC-6702Azhar MushtaqInstitute of Chemistry IAH CR-178
+Friday8:00 AM - 9:20 AM
+Database Administration and Management
+#ITDC-6201
+Amina NawazDepartment of Statistics AKM CR-85
+Friday8:00 AM - 9:00 AMTechnical & Business Writing #ENGL-6101Naima Tassadiq
+Department of Sociology and
+Criminology JHB CR-197
+Friday
+10:00 AM - 10:40
+AM
+Civics and Community Engagement
+#URCG-5125
+Yasir Iqbal Qureshi
+Department of Information
+Technology Maryam Hall CR-2
+Friday
+10:50 AM - 12:20
+PM
+Understanding of Holy Quran-II #URCG-5130
+Muhammad Waqas
+Khawar
+Physics Hall
+Friday
+12:20 PM - 1:40
+PM
+Database Administration and Management
+#ITDC-6201
+Amina Nawaz
+Department of Information
+Technology MAB CR-170
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2025-2027 )
+...
+DayTimeSubject (Course Code)TeacherRoom
+Wednesday8:00 AM - 9:00 AMTechnical & Business Writing #ENGL-6101Naima Tassadiq
+Department of Mathematics ABN
+CR-70
+Wednesday
+9:00 AM - 10:00
+AM
+Network Security #ITDE-6216Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Wednesday
+10:00 AM - 11:20
+AM
+Civics and Community Engagement
+#URCG-5125
+Yasir Iqbal Qureshi
+Department of Information
+Technology Maryam Hall CR-2
+Wednesday
+12:40 PM - 1:20
+PM
+Civics and Community Engagement
+#URCG-5125
+Yasir Iqbal Qureshi
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday1:20 PM - 2:40 PMProfessional Practices #URCS-6101Aisha Tehreem
+Department of Information
+Technology MAB CR-167
+
+Thursday8:00 AM - 9:00 AMWeb Engineering #CSDE-6205Amna Safder
+Department of Computer Science
+Smart Lab
+Thursday
+9:00 AM - 10:00
+AM
+Information Technology Infrastructure
+#ITDC-6203
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Thursday
+10:00 AM - 11:00
+AM
+Network Security #ITDE-6216Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Thursday1:00 PM - 2:20 PM
+Database Administration and Management
+#ITDC-6201
+Amina Nawaz
+Department of Information
+Technology Maryam Hall CR-9
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )
+Semester...
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:20 AM
+Database Administration and Management
+#ITDC-6201
+Amina Nawaz
+Department of Information
+Technology Maryam Hall CR-5
+Monday
+10:20 AM - 11:40
+AM
+Database Administration and Management
+#ITDC-6201
+Amina Nawaz
+Department of Information
+Technology Maryam Hall CR-5
+Monday
+12:00 PM - 1:00
+PM
+Mobile Application Development I
+#CSDE-6202
+Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Tuesday8:00 AM - 9:00 AM
+Mobile Application Development I
+#CSDE-6202
+Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Tuesday
+9:20 AM - 10:40
+AM
+Foreign Language (Arabic/French etc.)
+#URCA-5102
+Amjad Hussain
+Department of Information
+Technology Maryam Hall CR-5
+Friday
+10:00 AM - 11:20
+AM
+System and Network Administration
+#ITDC-6202
+Misbah Jabeen
+Department of Mathematics ABN
+CR-70
+Friday
+11:20 AM - 12:20
+PM
+UI/UX Designing #ITDE-6218Usma Bibi
+Department of Information
+Technology MAB CR-170
+
+Schedule for: BS in Information Technology (5th Semester Intake) Self Support 0 ( 2026-2028 )
+...
+DayTimeSubject (Course Code)TeacherRoom
+Wednesday
+9:00 AM - 10:00
+AM
+Operating Systems #CMPC-6201Abdul Rauf
+Department of Information
+Technology Maryam Hall CR-8
+Wednesday
+12:20 PM - 1:20
+PM
+UI/UX Designing #ITDE-6218Usma Bibi
+Department of Political Science
+Maryam Hall CR-3
+Thursday
+9:00 AM - 10:00
+AM
+Operating Systems #CMPC-6201Abdul Rauf
+Department of Information
+Technology Maryam Hall CR-5
+Thursday
+12:00 PM - 1:20
+PM
+System and Network Administration
+#ITDC-6202
+Misbah Jabeen
+Department of Information
+Technology MAB CR-171
+Schedule for: BS in Information Technology Regular 0 ( 2022-2026 ) Semester#8
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+10:00 AM - 11:00
+AM
+Cyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Tuesday8:00 AM - 9:00 AM
+Database Administration and Management
+#ITCC-406 (Practical)
+Aoun Abbas
+Department of Information
+Technology MAB CR-171
+Tuesday
+9:00 AM - 10:00
+AM
+Final Year Project-II #CMPC-402
+Dr. Khalid Mahmood
+Aamir
+Department of Information
+Technology MAB CR-170
+Tuesday
+10:50 AM - 11:30
+AM
+Translation of Holy Quran-IV #URCG-5111Faisal imranPhysics Hall
+
+Wednesday
+9:00 AM - 10:00
+AM
+Database Administration and Management
+#ITCC-406
+Aoun Abbas
+Department of Information
+Technology MAB CR-167
+Wednesday
+11:40 AM - 12:40
+PM
+Citizenship #URCC-1010Zubair Hanif
+Department of Information
+Technology MAB CR-169
+Wednesday
+12:40 PM - 1:40
+PM
+Cyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Thursday
+11:00 AM - 12:00
+PM
+Final Year Project-II #CMPC-402
+Dr. Khalid Mahmood
+Aamir
+Department of Information
+Technology MAB CR-170
+Thursday
+12:00 PM - 1:00
+PM
+Citizenship #URCC-1010Zubair Hanif
+Department of Information
+Technology Maryam Hall CR-5
+Friday
+9:00 AM - 10:00
+AM
+Database Administration and Management
+#ITCC-406
+Aoun Abbas
+Department of Information
+Technology MAB CR-167
+Friday
+11:00 AM - 12:00
+PM
+Database Administration and Management
+#ITCC-406 (Practical)
+Aoun Abbas
+Department of Computer Science
+Smart Lab
+Schedule for: BS in Information Technology Regular 0 ( 2023-2027 ) Semester#6
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMTechnical and Business Writing #ENGL-302Asad Nazar Awan
+Institute of Arts and Design JBN
+CR-199
+Monday
+9:00 AM - 10:00
+AM
+Human Resource Management #BUSB-302Atia Bajwa
+Department of Information
+Technology MAB CR-169
+Tuesday8:00 AM - 9:00 AM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar Choudry
+Department of Information
+Technology MAB CR-170
+Tuesday
+9:40 AM - 10:40
+AM
+Routing and Switching #ITEC-414Zill e HaseebInstitute of Chemistry IAH CR-180
+Tuesday
+11:00 AM - 12:00
+PM
+Linear Algebra #MATH-5105Shamakh
+Department of Information
+Technology Maryam Hall CR-8
+
+Wednesday8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday
+9:00 AM - 10:00
+AM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar Choudry
+Department of Information
+Technology MAB CR-171
+Wednesday
+12:00 PM - 1:00
+PM
+Routing and Switching #ITEC-414Zill e Haseeb
+Department of Information
+Technology Maryam Hall CR-8
+Thursday8:00 AM - 9:00 AMHuman Resource Management #BUSB-302Atia Bajwa
+Department of Information
+Technology MAB CR-170
+Thursday
+9:00 AM - 10:00
+AM
+Linear Algebra #MATH-5105Shamakh
+Department of Information
+Technology MAB CR-166
+Thursday
+10:00 AM - 10:40
+AM
+Translation of Holy Quran-III #URCG-5111Muhammad Abrar
+Department of Information
+Technology Maryam Hall CR-2
+Friday8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid
+Department of Information
+Technology MAB CR-170
+Friday
+11:00 AM - 12:00
+PM
+Technical and Business Writing #ENGL-302Asad Nazar AwanDepartment of Statistics AKM CR-83
+Schedule for: BS in Information Technology Regular 0 ( 2024-2028 ) Semester#4
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+9:00 AM - 10:00
+AM
+Cyber Security #ITDC-5202Ayesha Shahzad
+Department of Information
+Technology MAB CR-168
+Monday
+10:40 AM - 11:40
+AM
+Linear Algebra #MATH-5102Dr. Muhammad Yaseen
+Department of History and Pakistan
+Studies ALB CR-62
+Tuesday8:00 AM - 9:00 AMWeb Technologies #ITDC-5201Amna SafderDepartment of Statistics AKM CR-84
+Tuesday
+9:00 AM - 10:00
+AM
+Applied Physics #URCW-5201Assad Abbas Malik
+Department of Information
+Technology MAB CR-169
+
+Tuesday
+10:00 AM - 11:00
+AM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Wednesday8:00 AM - 8:40 AMTranslation of Holy Quran-II #URCG-5111Asif ur RehmanPhysics Hall
+Wednesday
+9:00 AM - 10:00
+AM
+Multivariable Calculus #MATH-5101Mr. Mudassar Iqbal
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday
+10:40 AM - 11:40
+AM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Thursday8:00 AM - 9:00 AMApplied Physics #URCW-5201Assad Abbas Malik
+Department of Information
+Technology MAB CR-167
+Thursday
+10:40 AM - 11:40
+AM
+Web Technologies #ITDC-5201Amna SafderInstitute of Chemistry IAH CR-180
+Thursday
+12:00 PM - 1:00
+PM
+Linear Algebra #MATH-5102Dr. Muhammad Yaseen
+Department of Information
+Technology Maryam Hall CR-8
+Friday8:00 AM - 9:00 AMMultivariable Calculus #MATH-5101Mr. Mudassar Iqbal
+Department of Information
+Technology MAB CR-169
+Friday
+9:20 AM - 10:20
+AM
+Cyber Security #ITDC-5202Ayesha Shahzad
+Department of Information
+Technology Maryam Hall CR-9
+Schedule for: BS in Information Technology Regular 0 ( 2024-2028 ) Semester#5
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMMobile Application Development #ITEC-303Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Monday
+11:00 AM - 12:00
+PM
+Cloud Computing #ITEC-302Dr. Humaira Ijaz
+Department of Information
+Technology MAB CR-170
+Tuesday8:00 AM - 9:00 AMDatabase Systems #CMPC-301 (Practical)Misbah Jabeen
+Department of Information
+Technology MAB CR-169
+
+Tuesday
+9:00 AM - 10:00
+AM
+System and Network Administration
+#ITCC-301 (Practical)
+Misbah Jabeen
+Institute of Arts and Design JBN
+CR-201
+Tuesday
+10:00 AM - 11:00
+AM
+Mobile Application Development #ITEC-303Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Tuesday
+12:10 PM - 1:10
+PM
+Information Security #CMPC-303Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Tuesday1:10 PM - 2:10 PMCloud Computing #ITEC-302Dr. Humaira Ijaz
+Department of Information
+Technology MAB CR-171
+Wednesday8:00 AM - 9:00 AM
+System and Network Administration
+#ITCC-301
+Misbah Jabeen
+Department of Sociology and
+Criminology JHB CR-197
+Wednesday
+10:20 AM - 11:20
+AM
+Database Systems #CMPC-301 (Practical)Misbah Jabeen
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Wednesday
+11:20 AM - 12:20
+PM
+System and Network Administration
+#ITCC-301 (Practical)
+Misbah Jabeen
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Thursday
+9:00 AM - 10:00
+AM
+Database Systems #CMPC-301Misbah Jabeen
+Department of Information
+Technology Maryam Hall CR-8
+Thursday
+12:00 PM - 1:00
+PM
+Information Security #CMPC-303Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Friday8:00 AM - 9:00 AMDatabase Systems #CMPC-301Misbah Jabeen
+Department of Information
+Technology MAB CR-166
+Friday
+9:00 AM - 10:00
+AM
+System and Network Administration
+#ITCC-301
+Misbah Jabeen
+Department of Information
+Technology Maryam Hall CR-2
+Schedule for: BS in Information Technology Regular 0 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+
+Monday8:00 AM - 9:30 AMEthics-II #URCG-5132To be allocatedIAH CR-175 (Chemistry Hall)
+Monday
+10:00 AM - 11:00
+AM
+Software Engineering #CMPC-5101Aisha Tehreem
+Department of Information
+Technology MAB CR-170
+Monday
+12:00 PM - 1:00
+PM
+Object Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Information
+Technology MAB CR-168
+Monday1:20 PM - 2:20 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday8:00 AM - 9:30 AMUnderstanding of Holy Quran-II #URCG-5130
+Muhammad Umar
+Nissar Malik
+Pharmacy Hall
+Tuesday
+10:00 AM - 11:00
+AM
+Applied Physics #URCW-5201Naveed Ahmad Noor
+Institute of Arts and Design JBN
+CR-201
+Tuesday
+11:00 AM - 12:00
+PM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-166
+Wednesday8:00 AM - 9:20 AMPakistan Studies #URCG-5128Khalil ShahPharmacy Hall
+Wednesday
+10:20 AM - 11:20
+AM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-167
+Wednesday
+11:20 AM - 12:20
+PM
+Database Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB L-01
+Wednesday
+12:20 PM - 1:20
+PM
+Mathematics-II #URCM-5108Syda Faiqa HassanDepartment of Physics IAH CR-187
+Wednesday1:20 PM - 2:20 PMDatabase Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-166
+Thursday8:00 AM - 9:00 AMDigital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-169
+Thursday
+9:00 AM - 10:00
+AM
+Software Engineering #CMPC-5101Aisha Tehreem
+Department of Information
+Technology MAB CR-167
+Thursday
+10:00 AM - 11:00
+AM
+Mathematics-II #URCM-5108Syda Faiqa HassanDepartment of Statistics AKM CR-85
+
+Thursday
+11:00 AM - 12:00
+PM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB L-01
+Thursday
+12:00 PM - 1:00
+PM
+Applied Physics #URCW-5201Naveed Ahmad Noor
+Department of Mathematics ABN
+CR-68
+Friday
+9:00 AM - 10:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB L-01
+Friday1:20 PM - 2:20 PMObject Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Information
+Technology MAB CR-166
+Schedule for: BS in Information Technology Regular 0 ( 2025-2029 ) Semester#3
+DayTimeSubject (Course Code)TeacherRoom
+Monday9:00 AM - 9:40 AMComputer Networks #CMPC-5208Aoun Abbas
+Department of Information
+Technology MAB CR-166
+Monday
+9:40 AM - 10:40
+AM
+Calculus and Analytic Geometry (For Medical
+Students) #URCQ-5102
+AimanDepartment of Statistics AKM CR-85
+Monday
+12:00 PM - 1:00
+PM
+Data Structures #CMPC-5205Dr. Bushra Jamil
+Department of Information
+Technology MAB CR-171
+Tuesday8:00 AM - 9:20 AMInformation Security #CMPC-5206Ayesha Shahzad
+Department of Information
+Technology MAB CR-168
+Tuesday
+10:00 AM - 10:40
+AM
+Computer Networks #CMPC-5208Aoun Abbas
+Department of Mathematics AKM
+CR-76
+Tuesday
+10:40 AM - 11:40
+AM
+Software Engineering #CMPC-5101Saleha Nisar
+Department of Information
+Technology Maryam Hall CR-5
+Tuesday
+12:00 PM - 1:00
+PM
+Data Structures #CMPC-5205 (Practical)Saleha Nisar
+Department of Information
+Technology MAB L-01
+
+Tuesday1:00 PM - 2:00 PMInformation Security #CMPC-5206 (Practical)Ayesha Shahzad
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Wednesday
+9:00 AM - 10:00
+AM
+Artificial Intelligence #CMPC-5207Taj Mahmood
+Department of Information
+Technology MAB CR-166
+Wednesday
+10:00 AM - 11:00
+AM
+Data Structures #CMPC-5205Dr. Bushra Jamil
+Department of Information
+Technology MAB CR-166
+Thursday8:00 AM - 9:30 AMExpository Writing #URCG-5119Sana BatoolPhysics Hall
+Thursday
+10:00 AM - 11:00
+AM
+Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule
+Department of Information
+Technology MAB L-01
+Thursday
+12:00 PM - 1:00
+PM
+Information Security #CMPC-5206 (Practical)Ayesha Shahzad
+Department of Information
+Technology MAB L-01
+Friday8:00 AM - 9:00 AMArtificial Intelligence #CMPC-5207Taj Mahmood
+Department of Information
+Technology Maryam Hall CR-5
+Friday
+9:00 AM - 10:00
+AM
+Software Engineering #CMPC-5101Saleha Nisar
+Department of Information
+Technology Maryam Hall CR-8
+Friday
+10:00 AM - 11:00
+AM
+Data Structures #CMPC-5205 (Practical)Saleha Nisar
+Department of Information
+Technology MAB CR-168
+Friday
+11:00 AM - 12:00
+PM
+Calculus and Analytic Geometry (For Medical
+Students) #URCQ-5102
+AimanDepartment of Statistics AKM CR-81
+Friday
+12:00 PM - 1:00
+PM
+Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Schedule for: BS in Information Technology Regular 0 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+
+Monday
+9:00 AM - 10:20
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+Hamza Zaheer
+Department of Information
+Technology MAB CR-167
+Monday
+12:40 PM - 1:40
+PM
+BUSB-6101 #I
+Dr. Muhammad
+Mubushar
+Department of Mathematics AKM
+CR-77
+Monday2:20 PM - 3:20 PM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday8:00 AM - 9:30 AMUnderstanding of Holy Quran-I #URCG-5129Asiya BatoolPhysics Hall
+Tuesday
+11:00 AM - 12:00
+PM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Wednesday8:00 AM - 9:00 AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Wednesday
+9:00 AM - 10:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Shamakh
+Department of Information
+Technology MAB CR-169
+Thursday8:00 AM - 9:00 AMProgramming Fundamentals #CMPC-5201Taj Mahmood
+Department of Information
+Technology MAB CR-166
+Thursday
+9:00 AM - 10:00
+AM
+Programming Fundamentals #CMPC-5201Taj Mahmood
+Department of Information
+Technology MAB L-01
+Thursday
+10:00 AM - 11:00
+AM
+Applied Physics #URCW-5201Fahim AhmedDepartment of Statistics AKM CR-83
+Thursday
+10:00 AM - 11:00
+AM
+Applied Physics #URCW-5201Fahim AhmedDepartment of Statistics AKM CR-83
+Thursday
+11:00 AM - 12:00
+PM
+Mathematics I (For Medical Students)
+#URCM-5107
+Shamakh
+Department of Information
+Technology MAB CR-166
+Thursday
+12:00 PM - 1:00
+PM
+BUSB-6101 #I
+Dr. Muhammad
+Mubushar
+Department of Mathematics AKM
+CR-77
+Friday8:00 AM - 9:20 AMIslamic Studies #URCG-5105Sadia RafiqIAH CR-175 (Chemistry Hall)
+
+Friday
+9:20 AM - 10:50
+AM
+Functional English #URCG-5118Faizan AhmadIAH CR-175 (Chemistry Hall)
+Friday
+11:00 AM - 12:00
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Schedule for: BS in Information Technology Self Support 1 ( 2022-2026 ) Semester#8
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+10:00 AM - 11:00
+AM
+Citizenship #URCC-1010Yasir Iqbal Qureshi
+Department of Political Science
+Maryam Hall CR-3
+Monday
+11:00 AM - 12:00
+PM
+Final Year Project-II #CMPC-402Dr. Bushra Jamil
+Department of Computer Science
+Smart Lab
+Monday
+12:00 PM - 1:00
+PM
+Database Administration and Management
+#ITCC-406 (Practical)
+Amina Nawaz
+Department of Information
+Technology Maryam Hall CR-5
+Monday1:00 PM - 2:00 PMCyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Wednesday
+9:00 AM - 10:00
+AM
+Database Administration and Management
+#ITCC-406
+Zill e Haseeb
+Institute of Arts and Design JBN
+CR-209
+Wednesday
+10:00 AM - 10:40
+AM
+Translation of Holy Quran-IV #URCG-5111Faisal imranPhysics Hall
+Wednesday
+10:40 AM - 11:40
+AM
+Cyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Thursday8:00 AM - 9:00 AM
+Database Administration and Management
+#ITCC-406
+Zill e Haseeb
+Department of Information
+Technology Maryam Hall CR-2
+Thursday
+12:00 PM - 1:00
+PM
+Database Administration and Management
+#ITCC-406 (Practical)
+Amina Nawaz
+Department of Computer Science
+Smart Lab
+
+Friday8:00 AM - 9:00 AMFinal Year Project-II #CMPC-402Dr. Bushra Jamil
+Department of Sociology and
+Criminology JHB CR-VCR (sociology)
+Friday
+9:00 AM - 10:00
+AM
+Citizenship #URCC-1010Yasir Iqbal Qureshi
+Department of Political Science
+Maryam Hall CR-4
+Schedule for: BS in Information Technology Self Support 1 ( 2023-2027 ) Semester#6
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar ChoudryDepartment of Statistics AKM CR-83
+Tuesday8:00 AM - 9:00 AMArtificial Intelligence #ITEC-416Rabia Zahid
+Department of Mathematics AKM
+CR-79
+Tuesday
+9:00 AM - 10:00
+AM
+Human Resource Management #BUSB-302Hasnain AbidDepartment of Statistics AKM CR-83
+Tuesday
+11:40 AM - 12:40
+PM
+Technical and Business Writing #ENGL-302Shoaib Mehmood
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday
+11:00 AM - 12:00
+PM
+Routing and Switching #ITEC-414Zill e Haseeb
+Department of Information
+Technology Maryam Hall CR-8
+Wednesday
+12:00 PM - 12:40
+PM
+Translation of Holy Quran-III #URCG-5111Naeem Ullah Farooq
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday1:00 PM - 2:00 PMTechnical and Business Writing #ENGL-302Shoaib Mehmood
+Department of Information
+Technology Maryam Hall CR-8
+Thursday8:00 AM - 9:00 AMLinear Algebra #MATH-5105Adeeba Rafi
+Department of Mathematics AKM
+CR-77
+Thursday
+10:00 AM - 11:00
+AM
+Routing and Switching #ITEC-414Zill e Haseeb
+Department of Information
+Technology Maryam Hall CR-9
+Thursday
+12:00 PM - 1:00
+PM
+Human Resource Management #BUSB-302Hasnain Abid
+Department of Information
+Technology Maryam Hall CR-9
+
+Friday
+9:00 AM - 10:00
+AM
+Artificial Intelligence #ITEC-416Rabia Zahid
+Department of Mathematics AKM
+CR-77
+Friday
+10:20 AM - 11:20
+AM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar Choudry
+Department of Information
+Technology Maryam Hall CR-9
+Friday1:00 PM - 2:00 PMLinear Algebra #MATH-5105Adeeba Rafi
+Department of Information
+Technology MAB CR-168
+Schedule for: BS in Information Technology Self Support 1 ( 2024-2028 ) Semester#4
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMLinear Algebra #MATH-5102
+Dr. Muhammad
+Samraiz
+Department of Statistics AKM CR-81
+Monday
+10:00 AM - 11:00
+AM
+Multivariable Calculus #MATH-5101Salma Naseer
+Department of Mathematics AKM
+CR-76
+Monday
+11:00 AM - 12:00
+PM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Tuesday
+9:20 AM - 10:20
+AM
+Cyber Security #ITDC-5202Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Wednesday8:00 AM - 9:00 AMApplied Physics #URCW-5201Assad Abbas Malik
+Department of Information
+Technology MAB CR-168
+Wednesday
+11:40 AM - 12:40
+PM
+Cyber Security #ITDC-5202Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Wednesday
+12:40 PM - 1:40
+PM
+Applied Physics #URCW-5201Assad Abbas Malik
+Department of Information
+Technology MAB CR-169
+Thursday
+11:00 AM - 12:00
+PM
+Linear Algebra #MATH-5102
+Dr. Muhammad
+Samraiz
+Department of Information
+Technology Maryam Hall CR-9
+Thursday
+12:00 PM - 1:00
+PM
+Web Technologies #ITDC-5201Amna Safder
+Department of Information
+Technology Maryam Hall CR-2
+
+Thursday1:00 PM - 2:00 PM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Friday
+9:30 AM - 10:10
+AM
+Translation of Holy Quran-II #URCG-5111Sana TabusamPhysics Hall
+Friday
+10:10 AM - 11:10
+AM
+Web Technologies #ITDC-5201Amna Safder
+Department of Information
+Technology MAB CR-166
+Friday
+11:10 AM - 12:10
+PM
+Multivariable Calculus #MATH-5101Salma Naseer
+Department of Mathematics AKM
+CR-76
+Schedule for: BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 8:40 AMEthics-II #URCG-5132To be allocated
+Department of Mathematics ABN
+CR-68
+Monday
+9:30 AM - 10:50
+AM
+Pakistan Studies #URCG-5128Ifra BadarIAH CR-175 (Chemistry Hall)
+Monday
+12:00 PM - 1:00
+PM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology Maryam Hall CR-8
+Monday1:00 PM - 2:00 PMObject Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Political Science
+Maryam Hall CR-3
+Monday2:20 PM - 3:20 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB L-01
+Tuesday8:00 AM - 9:00 AMMathematics-II #URCM-5108Syda Faiqa Hassan
+Department of Information
+Technology Maryam Hall CR-9
+Tuesday
+9:00 AM - 10:00
+AM
+Applied Physics #URCW-5201Naveed Ahmad Noor
+Institute of Arts and Design JBN
+CR-199
+Tuesday
+11:00 AM - 12:00
+PM
+Database Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB L-01
+
+Tuesday1:00 PM - 2:00 PMSoftware Engineering #CMPC-5101Amna Tahir
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday8:00 AM - 9:00 AMMathematics-II #URCM-5108Syda Faiqa Hassan
+Department of Information
+Technology Maryam Hall CR-8
+Wednesday
+10:00 AM - 11:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday
+11:40 AM - 12:40
+PM
+Applied Physics #URCW-5201Naveed Ahmad Noor
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday
+12:40 PM - 1:40
+PM
+Object Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Information
+Technology Maryam Hall CR-5
+Thursday
+9:00 AM - 10:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Institute of Arts and Design JBN
+CR-203
+Thursday
+10:00 AM - 11:00
+AM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology Maryam Hall CR-8
+Thursday1:00 PM - 2:00 PM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Friday8:00 AM - 9:00 AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Friday
+10:50 AM - 12:20
+PM
+Understanding of Holy Quran-II #URCG-5130
+Muhammad Waqas
+Khawar
+Physics Hall
+Friday2:00 PM - 3:00 PMSoftware Engineering #CMPC-5101Amna Tahir
+Department of Information
+Technology Maryam Hall CR-8
+Schedule for: BS in Information Technology Self Support 1 ( 2025-2029 ) Semester#3
+DayTimeSubject (Course Code)TeacherRoom
+
+Monday8:00 AM - 9:00 AMArtificial Intelligence #CMPC-5207Taj Mahmood
+Department of Information
+Technology MAB CR-170
+Monday
+10:00 AM - 11:00
+AM
+Information Security #CMPC-5206 (Practical)Ayesha Shahzad
+Department of Information
+Technology Maryam Hall CR-9
+Monday1:40 PM - 2:40 PMSoftware Engineering #CMPC-5101Saleha Nisar
+Department of History and Pakistan
+Studies ALB CR-63
+Tuesday
+9:00 AM - 10:00
+AM
+Artificial Intelligence #CMPC-5207Taj Mahmood
+Department of Information
+Technology MAB CR-171
+Tuesday1:30 PM - 2:30 PMSoftware Engineering #CMPC-5101Saleha Nisar
+Department of Information
+Technology Maryam Hall CR-2
+Wednesday8:00 AM - 9:00 AM
+Calculus and Analytic Geometry (For Medical
+Students) #URCQ-5102
+Aiman
+Department of Information
+Technology MAB CR-171
+Wednesday
+9:00 AM - 10:00
+AM
+Calculus and Analytic Geometry (For Medical
+Students) #URCQ-5102
+Aiman
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday
+12:20 PM - 1:20
+PM
+Computer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule
+Department of Information
+Technology MAB L-01
+Wednesday1:20 PM - 2:00 PMComputer Networks #CMPC-5208Rimsha Mushtaq
+Department of Information
+Technology MAB CR-171
+Thursday8:00 AM - 9:00 AMData Structures #CMPC-5205 (Practical)Laiba Shaheen
+Department of Information
+Technology MAB CR-171
+Thursday
+9:00 AM - 10:00
+AM
+Data Structures #CMPC-5205Laiba Shaheen
+Department of Information
+Technology Maryam Hall CR-2
+Thursday
+10:00 AM - 10:40
+AM
+Computer Networks #CMPC-5208Rimsha Mushtaq
+Department of Information
+Technology MAB CR-169
+Thursday
+12:10 PM - 1:40
+PM
+Expository Writing #URCG-5119Sana BatoolPharmacy Hall
+Thursday1:40 PM - 2:40 PMInformation Security #CMPC-5206 (Practical)Ayesha Shahzad
+Department of History and Pakistan
+Studies ALB CR-62
+Friday8:00 AM - 9:20 AMInformation Security #CMPC-5206Ayesha ShahzadInstitute of Chemistry IAH CR-178
+
+Friday
+9:20 AM - 10:20
+AM
+Data Structures #CMPC-5205Laiba Shaheen
+Department of Information
+Technology MAB CR-169
+Friday
+11:00 AM - 12:00
+PM
+Data Structures #CMPC-5205 (Practical)Laiba Shaheen
+Department of Information
+Technology MAB CR-168
+Friday1:00 PM - 2:00 PMComputer Networks #CMPC-5208 (Practical)Ismael Mahaman Soule
+Department of Information
+Technology MAB L-01
+Schedule for: BS in Information Technology Self Support 1 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Aoun Abbas
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Monday
+9:00 AM - 10:00
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Monday
+12:00 PM - 1:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+Usma Bibi
+Department of Information
+Technology Maryam Hall CR-9
+Tuesday8:00 AM - 9:00 AMApplied Physics #URCW-5201Fahim Ahmed
+Institute of Arts and Design JBN
+CR-209
+Tuesday
+9:00 AM - 10:00
+AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Aoun Abbas
+Department of Information
+Technology MAB L-01
+Tuesday
+10:00 AM - 11:00
+AM
+Functional English #URCG-5118Wajiha Amjad
+Institute of Arts and Design JBN
+CR-206
+Wednesday8:40 AM - 9:40 AMProgramming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology MAB CR-170
+Wednesday
+11:00 AM - 12:00
+PM
+Functional English #URCG-5118Wajiha AmjadDepartment of Physics IAH CR-185
+
+Wednesday
+12:00 PM - 12:40
+PM
+Islamic Studies #URCG-5105Muhammad Abrar
+Department of Information
+Technology Maryam Hall CR-2
+Thursday8:00 AM - 9:00 AMApplied Physics #URCW-5201Fahim AhmedDepartment of Statistics AKM CR-84
+Thursday
+10:00 AM - 11:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Muhammad Zain
+Yousaf
+Department of Information
+Technology MAB CR-171
+Thursday
+11:00 AM - 11:40
+AM
+Islamic Studies #URCG-5105Muhammad Abrar
+Department of Information
+Technology Maryam Hall CR-5
+Thursday
+11:40 AM - 12:20
+PM
+Understanding of Holy Quran-I #URCG-5129Asiya Batool
+Institute of Arts and Design JBN
+CR-209
+Thursday1:00 PM - 2:00 PM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB L-01
+Friday8:00 AM - 9:00 AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Muhammad Zain
+Yousaf
+Department of Statistics AKM CR-83
+Friday
+9:00 AM - 10:00
+AM
+BUSB-6101 #IMehreen ZahidDepartment of Physics IAH CR-182
+Friday
+10:00 AM - 11:00
+AM
+Programming Fundamentals #CMPC-5201Umer farooq
+Department of Information
+Technology MAB CR-167
+Friday
+11:40 AM - 12:40
+PM
+BUSB-6101 #IMehreen Zahid
+Department of Information
+Technology Maryam Hall CR-5
+Schedule for: BS in Information Technology Self Support 2 ( 2022-2026 ) Semester#8
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+10:00 AM - 11:00
+AM
+Database Administration and Management
+#ITCC-406
+Aoun Abbas
+Department of Information
+Technology MAB CR-171
+Monday
+11:00 AM - 12:00
+PM
+Cyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+
+Monday
+12:00 PM - 1:00
+PM
+Final Year Project-II #CMPC-402Shafaan Khaliq Bhatti
+Department of Computer Science
+Smart Lab
+Monday1:00 PM - 2:00 PMCitizenship #URCC-1010
+Muhammad Zeeshan
+Idrees
+Department of Information
+Technology MAB CR-167
+Tuesday
+12:30 PM - 1:30
+PM
+Database Administration and Management
+#ITCC-406
+Aoun Abbas
+Department of Information
+Technology MAB CR-170
+Wednesday
+10:00 AM - 10:40
+AM
+Translation of Holy Quran-IV #URCG-5111Faisal imranPhysics Hall
+Wednesday
+10:40 AM - 11:40
+AM
+Database Administration and Management
+#ITCC-406 (Practical)
+Aoun Abbas
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday
+12:00 PM - 1:00
+PM
+Database Administration and Management
+#ITCC-406 (Practical)
+Aoun Abbas
+Department of Computer Science
+Smart Lab
+Wednesday1:00 PM - 2:00 PMFinal Year Project-II #CMPC-402Shafaan Khaliq Bhatti
+Department of Computer Science
+Smart Lab
+Thursday1:00 PM - 2:00 PMCitizenship #URCC-1010
+Muhammad Zeeshan
+Idrees
+Department of Information
+Technology Maryam Hall CR-8
+Friday
+12:00 PM - 1:00
+PM
+Cyber Security #ITCC-402Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Schedule for: BS in Information Technology Self Support 2 ( 2023-2027 ) Semester#6
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMTechnical and Business Writing #ENGL-302Wajiha Amjad
+Department of Information
+Technology Maryam Hall CR-9
+Monday
+9:00 AM - 10:00
+AM
+Linear Algebra #MATH-5105Amna Bibi
+Department of Information
+Technology Maryam Hall CR-2
+Monday
+10:00 AM - 10:40
+AM
+Translation of Holy Quran-III #URCG-5111Ahmad Bilal
+Department of Information
+Technology Maryam Hall CR-2
+
+Tuesday8:00 AM - 9:00 AMRouting and Switching #ITEC-414Zill e Haseeb
+Department of Political Science
+Maryam Hall CR-3
+Tuesday
+9:00 AM - 10:00
+AM
+Artificial Intelligence #ITEC-416Rabia Zahid
+Department of Information
+Technology Maryam Hall CR-2
+Wednesday8:00 AM - 9:00 AMLinear Algebra #MATH-5105Amna Bibi
+Department of Information
+Technology Maryam Hall CR-5
+Wednesday
+10:00 AM - 11:00
+AM
+Artificial Intelligence #ITEC-416Rabia Zahid
+Department of Information
+Technology MAB CR-171
+Wednesday
+12:40 PM - 1:40
+PM
+Human Resource Management #BUSB-302
+Dr. Muhammad Saqib
+Nawaz
+Department of Political Science
+Maryam Hall CR-4
+Thursday8:00 AM - 9:00 AMHuman Resource Management #BUSB-302
+Dr. Muhammad Saqib
+Nawaz
+Department of Mathematics AKM
+CR-76
+Thursday
+9:00 AM - 10:00
+AM
+Technical and Business Writing #ENGL-302Wajiha Amjad
+Department of Sociology and
+Criminology JHB CR-195
+Thursday
+11:00 AM - 12:00
+PM
+Routing and Switching #ITEC-414Zill e Haseeb
+Department of Information
+Technology Maryam Hall CR-2
+Thursday2:00 PM - 3:00 PM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar Choudry
+Department of Information
+Technology MAB CR-169
+Thursday2:00 PM - 3:00 PM
+E-Commerce Applications Development
+#ITEC-401
+Sikandar Choudry
+Department of Information
+Technology MAB CR-169
+Schedule for: BS in Information Technology Self Support 2 ( 2024-2028 ) Semester#4
+DayTimeSubject (Course Code)TeacherRoom
+Monday
+12:00 PM - 1:00
+PM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Monday2:00 PM - 3:00 PMWeb Technologies #ITDC-5201Amna Safder
+Department of Information
+Technology MAB CR-168
+
+Tuesday
+9:00 AM - 10:00
+AM
+Multivariable Calculus #MATH-5101Salma Naseer
+Department of Mathematics AKM
+CR-76
+Tuesday
+10:00 AM - 11:00
+AM
+Cyber Security #ITDC-5202Ayesha Shahzad
+Department of Information
+Technology MAB CR-166
+Tuesday
+11:00 AM - 12:00
+PM
+Linear Algebra #MATH-5102Salma Naseer
+Department of Information
+Technology Maryam Hall CR-9
+Wednesday
+10:00 AM - 11:00
+AM
+Applied Physics #URCW-5201Muhammad Qasim
+Institute of Arts and Design JBN
+CR-209
+Wednesday
+12:20 PM - 1:20
+PM
+Computer Organization & Assembly Language
+#CMPC-5209
+Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-167
+Wednesday1:20 PM - 2:20 PMWeb Technologies #ITDC-5201Amna Safder
+Department of Political Science
+Maryam Hall CR-3
+Thursday
+10:00 AM - 11:00
+AM
+Multivariable Calculus #MATH-5101Salma Naseer
+Institute of Arts and Design JBN
+CR-205
+Thursday
+11:00 AM - 12:00
+PM
+Linear Algebra #MATH-5102Salma Naseer
+Department of Information
+Technology Maryam Hall CR-8
+Thursday1:00 PM - 2:00 PMApplied Physics #URCW-5201Muhammad Qasim
+Department of Information
+Technology MAB CR-166
+Friday
+9:30 AM - 10:10
+AM
+Translation of Holy Quran-II #URCG-5111Sana TabusamPhysics Hall
+Friday
+10:20 AM - 11:20
+AM
+Cyber Security #ITDC-5202Ayesha Shahzad
+Department of Information
+Technology Maryam Hall CR-8
+Schedule for: BS in Information Technology Self Support 2 ( 2025-2029 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMDigital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology MAB CR-166
+
+Monday
+9:30 AM - 10:50
+AM
+Pakistan Studies #URCG-5128Ifra BadarIAH CR-175 (Chemistry Hall)
+Monday
+10:50 AM - 12:20
+PM
+Understanding of Holy Quran-II #URCG-5130Muhammad RamzanPhysics Hall
+Monday
+12:20 PM - 1:20
+PM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday
+9:00 AM - 10:00
+AM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-166
+Tuesday
+10:00 AM - 11:00
+AM
+Digital Logic and Design #CMPC-5204Nisar Ahmad
+Department of Information
+Technology Maryam Hall CR-9
+Tuesday
+12:00 PM - 1:00
+PM
+Applied Physics #URCW-5201Adeel Younas Abid
+Department of Information
+Technology Maryam Hall CR-8
+Tuesday1:30 PM - 2:30 PMObject Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Information
+Technology MAB CR-170
+Wednesday
+9:20 AM - 10:00
+AM
+Ethics-II #URCG-5132To be allocatedPhysics Hall
+Wednesday
+10:00 AM - 11:00
+AM
+Mathematics-II #URCM-5108To be allocated
+Department of Information
+Technology Maryam Hall CR-8
+Wednesday
+12:30 PM - 1:30
+PM
+Database Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Thursday8:00 AM - 9:00 AMMathematics-II #URCM-5108To be allocated
+Department of Information
+Technology Maryam Hall CR-5
+Thursday
+11:00 AM - 12:00
+PM
+Database Systems #CMPC-5203Iqra khan
+Department of Information
+Technology MAB CR-167
+Thursday
+12:00 PM - 1:00
+PM
+Object Oriented Programming #CMPC-5202
+Dr. Hafiz Muhammad
+Imran
+Department of Information
+Technology MAB CR-166
+Friday8:00 AM - 9:00 AMApplied Physics #URCW-5201Adeel Younas Abid
+Department of Information
+Technology MAB CR-168
+
+Friday
+9:00 AM - 10:00
+AM
+Software Engineering #CMPC-5101Amna TahirDepartment of Statistics AKM CR-84
+Friday
+10:00 AM - 11:00
+AM
+Object Oriented Programming #CMPC-5202
+(Practical)
+Rimsha Mushtaq
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Friday1:00 PM - 2:00 PMSoftware Engineering #CMPC-5101Amna Tahir
+Department of History and Pakistan
+Studies ALB CR-63
+Friday2:00 PM - 3:00 PMDatabase Systems #CMPC-5203 (Practical)Sehrish Naveed
+Department of Information
+Technology MAB L-01
+Schedule for: BS in Information Technology Self Support 2 ( 2026-2030 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Monday8:00 AM - 9:00 AMApplied Physics #URCW-5201Sultan Mahmood Zangi
+Department of Information
+Technology MAB CR-169
+Monday
+9:00 AM - 10:00
+AM
+BUSB-6101 #IFaaiz Yousuf
+Department of Information
+Technology Maryam Hall CR-9
+Monday
+10:00 AM - 11:00
+AM
+Programming Fundamentals #CMPC-5201Umer farooq
+Institute of Arts and Design JBN
+CR-206
+Tuesday8:00 AM - 9:00 AMProgramming Fundamentals #CMPC-5201Umer farooqDepartment of Statistics AKM CR-83
+Tuesday
+9:00 AM - 10:00
+AM
+BUSB-6101 #IFaaiz Yousuf
+Department of Sociology and
+Criminology JHB CR-197
+Tuesday
+10:00 AM - 11:00
+AM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Misbah Jabeen
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Tuesday1:00 PM - 2:00 PMFunctional English #URCG-5118Arooge javed
+Department of History and Pakistan
+Studies ALB CR-62
+
+Wednesday
+12:00 PM - 1:00
+PM
+Functional English #URCG-5118Arooge javed
+Department of History and Pakistan
+Studies ALB CR-63
+Wednesday1:00 PM - 1:40 PMUnderstanding of Holy Quran-I #URCG-5129Naeem Ullah Farooq
+Department of History and Pakistan
+Studies ALB CR-63
+Wednesday1:40 PM - 2:40 PM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Thursday8:00 AM - 9:00 AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Maham Nageen
+Institute of Arts and Design JBN
+CR-203
+Thursday
+9:00 AM - 10:00
+AM
+Applications of Information and
+Communication Technologies #URCG-5123
+(Practical)
+Ismael Mahaman Soule
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Thursday
+11:00 AM - 12:00
+PM
+Programming Fundamentals #CMPC-5201
+(Practical)
+Misbah Jabeen
+Department of Information
+Technology MAB CyberL-05 (FYP
+Lab)
+Thursday
+12:00 PM - 1:20
+PM
+Applications of Information and
+Communication Technologies #URCG-5123
+Usma Bibi
+Department of Mathematics AKM
+CR-79
+Friday
+9:00 AM - 10:00
+AM
+Mathematics I (For Medical Students)
+#URCM-5107
+Maham Nageen
+Department of Mathematics ABN
+CR-68
+Friday
+12:00 PM - 1:20
+PM
+Islamic Studies #URCG-5105Ahmad Bilal
+Department of Information
+Technology MAB CR-171
+Friday1:20 PM - 2:20 PMApplied Physics #URCW-5201Sultan Mahmood ZangiInstitute of Chemistry IAH CR-177
+Schedule for: MS Information Technology Self Support 0 ( 2025-2027 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+Monday1:00 PM - 3:00 PMCryptography #ITCC-7403
+Dr. Khalid Mahmood
+Aamir
+Department of Information
+Technology MAB CR-170
+
+Tuesday
+12:00 PM - 2:00
+PM
+Distributed Computing #CSEC-706Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Wednesday
+11:00 AM - 1:00
+PM
+Intelligent Multi Agent systems #CSEC-736Dr. Humaira Ijaz
+Department of Information
+Technology MAB CR-166
+Thursday1:00 PM - 3:00 PMInformation Privacy and Security #ITCC-7404Azhar Mushtaq
+Department of Information
+Technology MAB CR-168
+Friday
+10:50 AM - 12:20
+PM
+Understanding of Holy Quran-II #URCG-5130
+Muhammad Waqas
+Khawar
+Physics Hall
+Schedule for: MS Information Technology Self Support 0 ( 2025-2027 ) Semester#3
+DayTimeSubject (Course Code)TeacherRoom
+Tuesday
+12:00 PM - 2:00
+PM
+Enterprise Data Center Design and
+Methodology #ITEC-705
+Shafaan Khaliq Bhatti
+Department of Information
+Technology MAB CR-167
+Thursday
+12:00 PM - 2:00
+PM
+Intelligent Agents Technology #CSEC-723Dr. Humaira Ijaz
+Department of Information
+Technology MAB CR-167
+Schedule for: PhD Information Technology Self Support 0 ( 2025-2028 ) Semester#2
+DayTimeSubject (Course Code)TeacherRoom
+Tuesday
+12:00 PM - 2:00
+PM
+Special Topics in Artificial Intelligence
+#ITEC-804
+Dr. Bushra Jamil
+Department of Information
+Technology MAB CR-166
+Wednesday
+10:20 AM - 11:50
+AM
+Understanding of Holy Quran-II #URCG-5130Naeem Ullah FarooqIAH CR-175 (Chemistry Hall)
+Thursday
+12:00 PM - 2:00
+PM
+Applied Cryptography #ITEC-808
+Dr. Khalid Mahmood
+Aamir
+Department of Information
+Technology MAB CR-170
+
+Friday
+11:20 AM - 1:20
+PM
+Advanced Research Methods #ITEC-702Dr. Muhammad Kaleem
+Department of Information
+Technology MAB CR-169
+Schedule for: PhD Information Technology Self Support 0 ( 2026-2029 ) Semester#1
+DayTimeSubject (Course Code)TeacherRoom
+Wednesday1:00 PM - 3:00 PMApplied Cryptography #ITEC-808
+Dr. Khalid Mahmood
+Aamir
+Department of Information
+Technology MAB CR-170
+Thursday1:20 PM - 3:20 PM
+Special Topics in Machine Learning
+#ITEC-803
+Dr. Bushra Jamil
+Department of Information
+Technology MAB CR-171
+Friday
+11:00 AM - 1:00
+PM
+Advance topics in Fog Computing #ITEC-709Dr. Humaira Ijaz
+Department of Information
+Technology MAB CR-167
